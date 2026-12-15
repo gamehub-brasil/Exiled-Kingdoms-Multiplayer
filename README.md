@@ -1,290 +1,104 @@
 <div align="center">
 
-[![English](https://img.shields.io/badge/Lang-English-blue?style=for-the-badge&logo=google-translate&logoColor=white)](README.md)
-[![Portuguese](https://img.shields.io/badge/Lang-Portuguese-green?style=for-the-badge&logo=google-translate&logoColor=white)](README.pt-BR.md)
+**🇬🇧 English** · [🇧🇷 Português](README.pt-BR.md)
 
-# ⚔️ Exiled Kingdoms — Multiplayer
+# ⚔️ Exiled Kingdoms Multiplayer
 
-### *The multiplayer that transforms Exiled Kingdoms into a new experience*
-![Downloads](https://img.shields.io/github/downloads/winlatorbrasil/Exiled-Kingdoms-Multiplayer/total?style=for-the-badge&logo=github&label=Downloads&color=brightgreen)
-![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Game](https://img.shields.io/badge/Game-Exiled%20Kingdoms-8B0000?style=for-the-badge)
-![Mode](https://img.shields.io/badge/Mode-Multiplayer%20LAN%20%7C%20WIFI-1E90FF?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Release%20Ready-gold?style=for-the-badge)
-![Languages](https://img.shields.io/badge/Languages-7-orange?style=for-the-badge)
+### Explore, fight and share items with your friends, over the internet, right in the game
 
-> **Improved Wi-Fi/VPN Co-op, 1v1 PVP Arena, New Companions, new questline, redone loot and medieval interface Exclusive.**
+[![Version](https://img.shields.io/github/v/release/gamehub-brasil/Exiled-Kingdoms-Multiplayer?style=for-the-badge&label=Version&color=c9a227)](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/gamehub-brasil/Exiled-Kingdoms-Multiplayer/total?style=for-the-badge&label=Downloads&color=2e7d32)](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases)
+![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Languages](https://img.shields.io/badge/Languages-EN%20%7C%20PT%20%7C%20ES%20%7C%20RU-8b5a2b?style=for-the-badge)
+
+<img src="docs/3.1/img/menu.jpg" width="860" alt="Exiled Kingdoms Multiplayer 3.1 main menu">
+
+### [⬇️ Download the latest version](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/latest) · [📖 Full guide with pictures](docs/3.1/README.md) · [🎬 Video](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.1/Exiled-Kingdoms-Multiplayer-3.1-demo.mp4)
+
+*The pictures show the game in Portuguese. Everything also appears in English, Spanish and Russian.*
 
 </div>
 
----
+> ### 🌐 No VPN and no third-party apps
+> You don't need a VPN, Hamachi, ZeroTier or Radmin. Every player stays at home, on Wi-Fi or mobile data, and joins the room from the game itself.
 
-## ✨Overview
+## 🚀 Start in 4 steps
 
-**Exiled Kingdoms — Multiplayer** is an ambitious reimagining of the original experience, focused on **more stable Wi-Fi/VPN multiplayer**, **some new content**, and a **unique medieval visual identity**.
+1. **Download and install** the APK of the [latest version](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/latest). It needs Android 8.0 or newer.
+2. On the main menu, tap **MULTIPLAYER** and create your account.
+3. **Create a room**, or join one from the list or with the ID your friend sends you.
+4. Tap **Open game** and load your character.
 
-This mod is designed to deliver a more vibrant, social, and immersive experience, with technical and design improvements that make each session much more interesting — whether exploring in co-op, facing another player in the arena, or discovering new stories scattered throughout the world.
+<div align="center"><img src="docs/3.1/criar.gif" width="760" alt="Creating a room"></div>
 
---
+## 🌐 Multiplayer
 
-## 🔥 Mod Highlights
+### Adventure as a group
+Up to **4 players** per room, each with a companion. Enemies get stronger as more players join.
 
-- ⚔️ **Reworked Wi-Fi/VPN Multiplayer** with improved sprite synchronization, combat, and movement
-- ⚔️ **Weapon and item upgrades up to level 10**
-- 🏟️ **Fully functional 1v1 PVP Arena** with reward system
-- 🧙 **Exclusive NPCs / Companions** with dialogues and Original questlines
-- 🎨 **Redesigned LAN lobby and chat** with a medieval dark fantasy interface
-- 📦 **Expanded loot system** for world containers
-- 🌍 **Multilingual support** with major translations in EN, ES, PT-BR, RU...
-- 🔧 **Important technical fixes** improvements to save export and import.
+<div align="center"><img src="docs/3.1/coop.gif" width="640" alt="Two players and their companions fighting a goblin"></div>
 
----
+### Chat with automatic translation
+Three tabs inside the game: **Room**, **World** and **Private**. Everyone writes in their own language and you read it in yours.
 
-## **LAN MODE IN UPPER RIGHT CORNER**
+<div align="center"><img src="docs/3.1/img/chat.jpg" width="760" alt="Chat with translated messages"></div>
 
-<img width="1571" height="731" alt="image" src="https://github.com/user-attachments/assets/a464cdd1-dc50-4a57-b426-b4e2f635c65d" />
-
-## **One device is the host, and the other is the client that will add the host's IP address or search for a LAN and connect.**
-
-<img width="1600" height="720" alt="image" src="https://github.com/user-attachments/assets/50415032-f33c-4375-8061-3011a714f6ae" />
-
-## **LAN chat for players to talk and see each other's location**
-
-<img width="1340" height="734" alt="image" src="https://github.com/user-attachments/assets/21fc7c5c-8ee4-4d49-8f38-226157da1504" />
-
----
-
-### 🎮 Increase and decrease the difficulty whenever you want
-
-<img width="560" height="678" alt="image" src="https://github.com/user-attachments/assets/987115a0-b311-40da-a8d6-8494f139e800" />
-
----
-
-## 📦 MENU MODS
-
-By default it is disabled; the player can activate the options if they want.
-
-<img width="1600" height="720" alt="image" src="https://github.com/user-attachments/assets/a8d350d9-e333-4968-af81-3dad9c49d597" />
-
----
-
-## 📦 VAULTS / SAFES
-
-Added a shortcut to the Vault/Safes in the player profile, allowing access from anywhere.
-
-<img width="1619" height="765" alt="image" src="https://github.com/user-attachments/assets/cdcd898c-44ab-498a-90b9-bed2e325fafd" />
-
-<img width="1600" height="720" alt="image" src="https://github.com/user-attachments/assets/c02762e6-2d8e-4a7e-b10a-f35bbd102b84" />
-
----
-
-## 🌍 MARK PLAYER MAPS
-
-Now you can see in real time the other player moving on the same map as you.
-
-<img width="1669" height="745" alt="image" src="https://github.com/user-attachments/assets/e080f4e4-a0d5-4142-9636-b740aaf0e670" />
-
----
-
-## ⚔️ WEAPON AND ITEM UPGRADES
-
-It is now possible to upgrade weapons and items up to level 10.
-
-<img width="1619" height="757" alt="image" src="https://github.com/user-attachments/assets/df3ebbbd-9b63-4641-87b2-094c77e51cee" />
-
----
-
-## 🎮 Enhanced Wi-Fi/VPN multiplayer
-
-The Wi-Fi/VPN system has been extensively reworked to make the cooperative experience smoother, more consistent, and more reliable.
-
-### ✅Main improvements
-
-- **Real-time sprite synchronization**
-
-- attack
-- walking
-- standing still
-- **Smoother remote movement** with optimized interpolation
-- **Functional AI companion** also for Wi-Fi/VPN clients
-- **Spatial combat sounds** respecting player proximity
-- **Functional Wi-Fi/VPN Chat** with multilingual support
-- **Proper cleaning of disconnected peers**
-- **Save corruption protection** to prevent improper serialization
-- **Preserved world NPCs**, without interference from peer states
-
----
-
-## ⚔️ 1v1 PVP Arena
-
-One of the mod's great new features is the **PVP Arena**, created for duels between players in Wi-Fi/VPN sessions.
-
-### 📍Where to find it
-The arena is located in the **Lannegar Valley**, where the **Arena Master** awaits the combatants.
-
-### 🧩 How it works
-
-1. Both players meet the Arena Master
-2. Both start the challenge
-3. Original equipment is temporarily stored
-4. Each player receives a standardized PVP kit
-5. Both are teleported to the PVP Arena
-6. The duel begins
-7. The winner speaks with the NPC in the arena to receive a reward
-8. Original equipment is returned
-9. The player can leave using **Scroll: Teleport** **INT 2 REQUIRED**.
-
-<img width="1600" height="720" alt="image" src="https://github.com/user-attachments/assets/dacdda09-437a-4bfd-9808-ee4c2caf2c59" />
-<img width="1600" height="746" alt="image" src="https://github.com/user-attachments/assets/135e3c32-bc01-4bf2-823b-3d326a765fad" />
-<img width="1600" height="746" alt="image" src="https://github.com/user-attachments/assets/a56b2928-5a65-4746-9e79-0554f3ce0bf1" />
-
-
-### 🛡️ Standard PVP Kit
-
-| Slot | Item |
-
-|------|------|
-
-| Weapon | Steel Longsword |
-
-| Shield | Steel Shield |
-
-| Armor | Chainmail |
-
-| Consumable | 2x Healing Potion |
-
-## 🏆 Rewards given by the arena NPC
-
-| Result | Reward |
-
-|-----------|-----------|
-
-| Victory | 200 gold + Scroll: Teleport + recovery of original equipment |
-
-| Defeat | Scroll: Teleport + recovery of original equipment |
-
-| Disconnection | Scroll: Teleport + recovery of original equipment |
-
-## ⚙️ PVP System Logic
-
-The PVP uses a smart chat-based synchronization approach to overcome Wi-Fi/VPN protocol limitations, allowing:
-
-- Elimination detection
-- Victory recognition
-- Correct reward delivery
-- Reliable arena output flow
-
----
-
-## 🧙 New Content
-
-### New Companions
-🎭 A mysterious character that appears in different parts of the world.
-
-⚔️ A new recruitable companion located in the **Tremadan Tower**.
-
-### 🏟️ Arena Master
-NPC responsible for initiating and managing PVP duels.
-
-- Location: **Lannegar Valley**
-
----
-
-## 🎨 Exclusive Medieval Interface
-
-The Wi-Fi/VPN lobby and chat have been redesigned to match the dark fantasy universe of Exiled Kingdoms.
-
-## 🖌️ Visual Identity
-
-- **Dark backgrounds** with copper and bronze tones
-- **Buttons with gold borders** and a medieval appearance
-- **Panels with parchment texture**
-- **Stylized dialogue windows**
-
-- **Themed chat** with its own visual presentation
-
----
-
-## 📦 Improved Loot System
-
-World containers now have more thematic and interesting loot tables, respecting the natural progression of the game.
-
-This keeps the loot rewarding without breaking the progression of the base game.
-
----
-
-## 🌍 Supported Languages
-
-| Language | Status |
-
-|--------|--------|
-
-| English | ✅ Complete |
-
-| Spanish | ✅ Complete |
-
-| Portuguese (Brazil) | ✅ Complete |
-
-| Russian | ✅ Basic |
-
-| German | ✅ Basic |
-
-| Polish | ✅ Basic |
-
-| Czech | ✅ Basic |
-
-> Exclusive content, including NPCs, PVP Arena, and main dialogues, has full support in **EN**, **ES**, and **PT-BR**.
-
----
-
-## 🔧 Technical Fixes
-
-The mod also received several important structural fixes for stability and reliability.
-
----
-
-## ⚠️ Important Notes
-
-### PVP Requirements
-- Both players must be on the same Wi-Fi/LAN network
-- It is recommended to have already visited **Kingsbridge**
-- PVP is **1v1** or **up to 6 players** and players need to start the challenge
-
-### Compatibility
-- **Android 5.0+ (API 21+)**
-
-- Based on the base version of Exiled Kingdoms
-
-### Known Limitations
-- PVP damage is calculated locally on each device
-- Network latency may cause slight delays in HP synchronization
-- **Scroll: Teleport** may not work in magically sealed areas, as in the original game
-
----
-
-## 📥 Download
+### Friends, profiles and notifications
+See other players' character sheets, add friends, choose your profile photo and get alerts while you play.
 
 <div align="center">
-
-### Launch APK
-
-**[⬇️ Download [APK](https://github.com/winlatorbrasil/Exiled-Kingdoms-Multiplayer/releases/tag/Exiled-Kingdoms-Multiplayer-1.0)**
-
+<img src="docs/3.1/img/perfil-jogador.jpg" width="49%" alt="Another player's profile">
+<img src="docs/3.1/img/foto-perfil.jpg" width="49%" alt="Choosing a profile photo">
 </div>
 
----
+### Share items
+Drop items on the ground, and any player in the room can pick them up.
 
-## 💬 Feedback and Bugs
+<div align="center"><img src="docs/3.1/itens.gif" width="760" alt="Dropping and picking up items"></div>
 
-Found a bug, synchronization problem, or suggestion for improvement?
+### PvP Arena
+Talk to the **Arena Master** in **Lannegar Valley**. Everyone fights with the arena's weapons, and the last one standing wins 100 gold and a Potion of Minor Healing.
 
-- Open an issue
-- Share screenshots or video
-- Specify which map/situation the problem occurred on
+<div align="center"><img src="docs/3.1/arena.gif" width="640" alt="Arena fight"></div>
 
-- If possible, describe if it was on the host or client
+## 🧩 MODS and upgrades
 
----
+Everything starts **off**. Turn on only what you want, for each character.
+
+<div align="center"><img src="docs/3.1/mods.gif" width="760" alt="MODS menu"></div>
+
+| Feature | What it does |
+|---|---|
+| 🧪 **MODS menu** | Infinite mana, Fast cooldown, XP x3, Infinite coins, +1 SP/AP, No damage, Teleport and Reputation |
+| ⚒️ **Upgrade items up to +10** | Use gems dropped by monsters. [See which ones and the chances](docs/3.1/drops.md) |
+| 🔐 **4 vaults** | Store and take items from anywhere |
+| 🌀 **Teleport** | Travel to 16 towns |
+| 🎚️ **Difficulty** | Raise or lower it at any time |
+| 📰 **News and videos** | Updates and videos inside the game, with one-tap updating |
+
+<div align="center">
+<img src="docs/3.1/melhorar.gif" width="49%" alt="Upgrading an item">
+<img src="docs/3.1/teleporte.gif" width="49%" alt="Teleport">
+</div>
+
+### 👉 [See the full guide, with every feature](docs/3.1/README.md)
+
+## 🧙 Extra content
+
+- A new companion you can recruit in **Tremadan Tower**.
+- The **Arena Master**, in **Lannegar Valley**.
+
+## ❓ Quick questions
+
+**Can I keep the original game installed?** Yes. The mod is a separate app.
+
+**Does updating from 3.0 erase my saves?** No. 3.1 installs over it and keeps everything.
+
+**Can I play alone?** Yes. Solo play works as before, with the MODS and upgrades.
+
+## 💬 Found a bug?
+
+[Open an issue](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/issues) with a screenshot or video. Tell us which map it happened on and whether you created the room or joined it.
 
 ## 🛡️ Credits
 
@@ -293,12 +107,5 @@ Found a bug, synchronization problem, or suggestion for improvement?
 **Based on Exiled Kingdoms**
 
 **Sprites taken from the Sorrow Mod**
-
-**Modification developed focusing on content expansion, multiplayer, and technical refinement**
-
----
-
-### ⚔️ Multiplayer
-### *A new way to experience Exiled Kingdoms*
 
 </div>
