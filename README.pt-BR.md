@@ -11,9 +11,9 @@
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Idiomas](https://img.shields.io/badge/Idiomas-PT%20%7C%20EN%20%7C%20ES%20%7C%20RU-8b5a2b?style=for-the-badge)
 
-<img src="docs/3.2/img/menu.jpg" width="860" alt="Menu principal do Exiled Kingdoms Multiplayer 3.2">
+<img src="docs/3.3/img/menu.jpg" width="860" alt="Menu principal do Exiled Kingdoms Multiplayer 3.3">
 
-### [⬇️ Baixar a versão mais nova](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/latest) · [📖 Guia completo com imagens](docs/3.2/README.pt-BR.md) · [🎬 Vídeo](https://youtu.be/PCzhqr3X9IE)
+### [⬇️ Baixar a versão mais nova](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/latest) · [📖 Guia completo com imagens](docs/3.3/README.pt-BR.md) · [🎬 Vídeo](https://youtu.be/PCzhqr3X9IE)
 
 </div>
 
@@ -49,9 +49,9 @@ Toque no **microfone**, à direita de **MP**, e fale com a sala. De perto a voz 
 <div align="center"><img src="docs/3.2/img/voz.jpg" width="760" alt="Botão de microfone e o nome de quem está falando"></div>
 
 ### Chat com tradução automática
-Três abas dentro do jogo: **Sala**, **Mundial** e **Privado**. Cada um escreve no seu idioma, e você lê no seu.
+Três conversas na tela inteira: **Sala**, **Mundial** e **Privado**. Cada um escreve no seu idioma, e você lê no seu. **Responda** a uma mensagem, **marque** um jogador com **@** e seja avisado quando falarem com você.
 
-<div align="center"><img src="docs/3.1/img/chat.jpg" width="760" alt="Chat com mensagens traduzidas"></div>
+<div align="center"><img src="docs/3.3/img/chat-pt.jpg" width="760" alt="Chat mundial com mensagens traduzidas"></div>
 
 ### Amigos, perfis e notificações
 Veja a ficha de outros jogadores, adicione amigos, escolha a sua foto de perfil e receba avisos durante o jogo.
@@ -80,7 +80,7 @@ Tudo começa **desligado**. Ligue só o que quiser, em cada personagem.
 | Recurso | O que faz |
 |---|---|
 | 🧪 **Menu MODS** | Mana infinita, Recarga rápida, XP x3, Moedas infinitas, +1 SP/AP, Sem dano, Teleporte e Reputação |
-| ⚒️ **Melhorar itens até +10** | Use gemas que caem de monstros. [Veja quais e as chances](docs/3.2/drops.pt-BR.md) |
+| ⚒️ **Melhorar itens até +10** | Use gemas que caem de monstros. [Veja quais e as chances](docs/3.3/drops.pt-BR.md) |
 | 🔐 **4 cofres** | Guarde e retire itens de qualquer lugar |
 | 🌀 **Teleporte** | Viaje para 16 cidades |
 | 🎚️ **Dificuldade** | Aumente ou diminua a qualquer momento |
@@ -91,7 +91,7 @@ Tudo começa **desligado**. Ligue só o que quiser, em cada personagem.
 <img src="docs/3.1/teleporte.gif" width="49%" alt="Teleporte">
 </div>
 
-### 👉 [Ver o guia completo, com todos os recursos](docs/3.2/README.pt-BR.md)
+### 👉 [Ver o guia completo, com todos os recursos](docs/3.3/README.pt-BR.md)
 
 ## 🧙 Conteúdo extra
 
@@ -102,7 +102,7 @@ Tudo começa **desligado**. Ligue só o que quiser, em cada personagem.
 
 **Posso ter o jogo original instalado junto?** Pode. O mod é um aplicativo separado.
 
-**Atualizar da 3.0 ou da 3.1 apaga meus saves?** Não. A 3.2 instala por cima e mantém tudo.
+**Atualizar apaga meus saves?** Não. A 3.3 instala por cima da 3.0, da 3.1 e da 3.2 e mantém tudo.
 
 **Posso jogar sozinho?** Pode. O modo solo continua igual, com os MODS e as melhorias.
 

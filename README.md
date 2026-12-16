@@ -11,9 +11,9 @@
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Languages](https://img.shields.io/badge/Languages-EN%20%7C%20PT%20%7C%20ES%20%7C%20RU-8b5a2b?style=for-the-badge)
 
-<img src="docs/3.2/img/menu.jpg" width="860" alt="Exiled Kingdoms Multiplayer 3.2 main menu">
+<img src="docs/3.3/img/menu.jpg" width="860" alt="Exiled Kingdoms Multiplayer 3.3 main menu">
 
-### [⬇️ Download the latest version](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/latest) · [📖 Full guide with pictures](docs/3.2/README.md) · [🎬 Video](https://youtu.be/PCzhqr3X9IE)
+### [⬇️ Download the latest version](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/latest) · [📖 Full guide with pictures](docs/3.3/README.md) · [🎬 Video](https://youtu.be/PCzhqr3X9IE)
 
 *The pictures show the game in Portuguese. Everything also appears in English, Spanish and Russian.*
 
@@ -51,9 +51,9 @@ Tap the **microphone**, to the right of **MP**, and talk to your room. Nearby vo
 <div align="center"><img src="docs/3.2/img/voz.jpg" width="760" alt="Microphone button and the name of who is talking"></div>
 
 ### Chat with automatic translation
-Three tabs inside the game: **Room**, **World** and **Private**. Everyone writes in their own language and you read it in yours.
+Three full-screen conversations: **Room**, **World** and **Private**. Everyone writes in their own language and you read it in yours. **Reply** to a message, **mention** a player with **@** and get a notice when someone talks to you.
 
-<div align="center"><img src="docs/3.1/img/chat.jpg" width="760" alt="Chat with translated messages"></div>
+<div align="center"><img src="docs/3.3/img/chat-en.jpg" width="760" alt="World chat with translated messages"></div>
 
 ### Friends, profiles and notifications
 See other players' character sheets, add friends, choose your profile photo and get alerts while you play.
@@ -82,7 +82,7 @@ Everything starts **off**. Turn on only what you want, for each character.
 | Feature | What it does |
 |---|---|
 | 🧪 **MODS menu** | Infinite mana, Fast cooldown, XP x3, Infinite coins, +1 SP/AP, No damage, Teleport and Reputation |
-| ⚒️ **Upgrade items up to +10** | Use gems dropped by monsters. [See which ones and the chances](docs/3.2/drops.md) |
+| ⚒️ **Upgrade items up to +10** | Use gems dropped by monsters. [See which ones and the chances](docs/3.3/drops.md) |
 | 🔐 **4 vaults** | Store and take items from anywhere |
 | 🌀 **Teleport** | Travel to 16 towns |
 | 🎚️ **Difficulty** | Raise or lower it at any time |
@@ -93,7 +93,7 @@ Everything starts **off**. Turn on only what you want, for each character.
 <img src="docs/3.1/teleporte.gif" width="49%" alt="Teleport">
 </div>
 
-### 👉 [See the full guide, with every feature](docs/3.2/README.md)
+### 👉 [See the full guide, with every feature](docs/3.3/README.md)
 
 ## 🧙 Extra content
 
@@ -104,7 +104,7 @@ Everything starts **off**. Turn on only what you want, for each character.
 
 **Can I keep the original game installed?** Yes. The mod is a separate app.
 
-**Does updating from 3.0 or 3.1 erase my saves?** No. 3.2 installs over it and keeps everything.
+**Does updating erase my saves?** No. 3.3 installs over 3.0, 3.1 and 3.2 and keeps everything.
 
 **Can I play alone?** Yes. Solo play works as before, with the MODS and upgrades.
 
