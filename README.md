@@ -13,7 +13,7 @@
 
 <img src="docs/3.2/img/menu.jpg" width="860" alt="Exiled Kingdoms Multiplayer 3.2 main menu">
 
-### [⬇️ Download the latest version](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/latest) · [📖 Full guide with pictures](docs/3.2/README.md) · [🎬 Video](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.2/Exiled-Kingdoms-Multiplayer-3.2-demo.mp4)
+### [⬇️ Download the latest version](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/latest) · [📖 Full guide with pictures](docs/3.2/README.md) · [🎬 Video](https://youtu.be/PCzhqr3X9IE)
 
 *The pictures show the game in Portuguese. Everything also appears in English, Spanish and Russian.*
 
@@ -43,7 +43,7 @@ A new game starts with an animated intro, and each of the 3 endings has its own 
 
 <div align="center"><img src="docs/3.2/img/abertura.jpg" width="760" alt="Scene from the animated intro"></div>
 
-Watch the intro: [Português](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.2/Exiled-Kingdoms-Multiplayer-intro-pt.mp4) · [English](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.2/Exiled-Kingdoms-Multiplayer-intro-en.mp4) · [Español](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.2/Exiled-Kingdoms-Multiplayer-intro-es.mp4) · [Русский](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.2/Exiled-Kingdoms-Multiplayer-intro-ru.mp4)
+▶️ [Watch the intro and the new features on YouTube](https://youtu.be/PCzhqr3X9IE) (narrated in Portuguese)
 
 ### 🎙️ Proximity voice
 Tap the **microphone**, to the right of **MP**, and talk to your room. Nearby voices are loud and distant ones are quieter. It starts off and nothing is recorded.

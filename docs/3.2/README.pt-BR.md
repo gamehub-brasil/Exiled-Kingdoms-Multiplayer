@@ -98,13 +98,7 @@ Os botões do Multiplayer ficam na barra de baixo, longe do joystick:
 - O som segue o volume de mídia do celular.
 - Depois do final da vitória, você continua jogando. Depois dos outros dois, o jogo volta ao menu principal, como no original.
 
-Ver a abertura: [Português](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.2/Exiled-Kingdoms-Multiplayer-intro-pt.mp4) · [English](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.2/Exiled-Kingdoms-Multiplayer-intro-en.mp4) · [Español](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.2/Exiled-Kingdoms-Multiplayer-intro-es.mp4) · [Русский](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.2/Exiled-Kingdoms-Multiplayer-intro-ru.mp4)
-
-<details><summary>⚠️ SPOILER: ver os 3 finais</summary>
-
-[Português](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.2/Exiled-Kingdoms-Multiplayer-SPOILER-endings-pt.mp4) · [English](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.2/Exiled-Kingdoms-Multiplayer-SPOILER-endings-en.mp4) · [Español](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.2/Exiled-Kingdoms-Multiplayer-SPOILER-endings-es.mp4) · [Русский](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.2/Exiled-Kingdoms-Multiplayer-SPOILER-endings-ru.mp4)
-
-</details>
+▶️ [Ver a abertura e as novidades no YouTube](https://youtu.be/PCzhqr3X9IE)
 
 ## 🎙️ Voz por proximidade
 

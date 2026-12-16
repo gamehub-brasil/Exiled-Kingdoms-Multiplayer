@@ -13,7 +13,7 @@
 
 <img src="docs/3.2/img/menu.jpg" width="860" alt="Menu principal do Exiled Kingdoms Multiplayer 3.2">
 
-### [⬇️ Baixar a versão mais nova](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/latest) · [📖 Guia completo com imagens](docs/3.2/README.pt-BR.md) · [🎬 Vídeo](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.2/Exiled-Kingdoms-Multiplayer-3.2-demo.mp4)
+### [⬇️ Baixar a versão mais nova](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/latest) · [📖 Guia completo com imagens](docs/3.2/README.pt-BR.md) · [🎬 Vídeo](https://youtu.be/PCzhqr3X9IE)
 
 </div>
 
@@ -41,7 +41,7 @@ Um jogo novo começa com uma abertura animada, e cada um dos 3 finais tem o seu 
 
 <div align="center"><img src="docs/3.2/img/abertura.jpg" width="760" alt="Cena da abertura animada"></div>
 
-Ver a abertura: [Português](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.2/Exiled-Kingdoms-Multiplayer-intro-pt.mp4) · [English](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.2/Exiled-Kingdoms-Multiplayer-intro-en.mp4) · [Español](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.2/Exiled-Kingdoms-Multiplayer-intro-es.mp4) · [Русский](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.2/Exiled-Kingdoms-Multiplayer-intro-ru.mp4)
+▶️ [Ver a abertura e as novidades no YouTube](https://youtu.be/PCzhqr3X9IE)
 
 ### 🎙️ Voz por proximidade
 Toque no **microfone**, à direita de **MP**, e fale com a sala. De perto a voz chega alta; de longe, mais baixa. Começa desligado e nada é gravado.
