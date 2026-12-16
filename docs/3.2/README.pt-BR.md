@@ -1,0 +1,338 @@
+<div align="center">
+
+# ⚔️ Exiled Kingdoms Multiplayer 3.2 — Guia completo
+
+[🇬🇧 English](README.md) · **🇧🇷 Português** · [⬇️ Baixar](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/latest) · [💎 Tabela de gemas](drops.pt-BR.md)
+
+<img src="img/menu.jpg" width="820" alt="Menu principal da versão 3.2">
+
+</div>
+
+> ### 🌐 Não precisa de VPN nem de aplicativo de terceiros
+> O multiplayer já vem dentro do jogo e funciona pela internet, no Wi-Fi ou nos dados móveis. Os jogadores **não** precisam estar na mesma rede, e ninguém precisa digitar IP ou instalar outro programa.
+
+## 📑 Índice
+
+| 🌐 Multiplayer | 🧩 MODS e melhorias |
+|---|---|
+| [Primeiro acesso](#-primeiro-acesso) | [Menu MODS](#-menu-mods) |
+| [Criar uma sala](#-criar-uma-sala) | [Melhorar itens até +10](#%EF%B8%8F-melhorar-itens-até-10) |
+| [Entrar em uma sala](#-entrar-em-uma-sala) | [Cofres](#-os-4-cofres-de-qualquer-lugar) |
+| [Dentro do jogo](#-dentro-do-jogo) | [Teleporte](#-teleporte-para-16-cidades) |
+| [Chat da sala, mundial e privado](#-chats) | [Reputação](#-reputação) |
+| [Tradução automática](#-tradução-automática) | [Atributos e habilidades](#-atributos-e-habilidades) |
+| [Amigos e perfis](#-amigos-e-perfis) | [Dificuldade](#%EF%B8%8F-dificuldade-a-qualquer-momento) |
+| [Foto de perfil](#%EF%B8%8F-foto-de-perfil) e [notificações](#-notificações) | [Novidades e vídeos no jogo](#-novidades-e-vídeos-dentro-do-jogo) |
+| [Largar e pegar itens](#-largar-e-pegar-itens) | [Quatro idiomas](#-quatro-idiomas) |
+| [Inimigos mais fortes em grupo](#-inimigos-mais-fortes-em-grupo) | [Dúvidas frequentes](#-dúvidas-frequentes) |
+| [Arena PvP](#%EF%B8%8F-arena-pvp) | [Backup dos jogos salvos](#-backup-dos-jogos-salvos) |
+| [Voz por proximidade](#%EF%B8%8F-voz-por-proximidade) | [Abertura e finais em vídeo](#-abertura-e-finais-em-vídeo) |
+
+---
+
+# 🌐 Multiplayer
+
+## 🔑 Primeiro acesso
+
+1. No menu principal, toque em **MULTIPLAYER**.
+2. Toque em **Criar conta** e escolha um usuário, uma senha e o nick que os outros vão ver. Se já tem conta, é só entrar.
+3. Pronto: abre o painel do Multiplayer. O servidor oficial já vem escolhido.
+
+<div align="center"><img src="../3.1/img/sala-2de4.jpg" width="760" alt="Painel do Multiplayer"></div>
+
+| Botão | Para que serve |
+|---|---|
+| **Chat mundial** | Conversar com todo mundo que está online |
+| **Amigos** | Procurar jogadores, responder pedidos e abrir conversas |
+| **Meu perfil** | Trocar a foto, ver e publicar a ficha do seu personagem |
+| **Salas disponíveis** | Ver as salas abertas e entrar em uma |
+| **Atualizar status** | Conferir a conexão e quantos jogadores estão na sala |
+
+## 🏠 Criar uma sala
+
+1. Confira o seu **nome de jogador** e escreva o **nome da sala**.
+2. Se quiser uma sala só para amigos, coloque uma **senha**.
+3. Escolha as opções e toque em **Criar sala**.
+4. Use **Copiar ID** ou **Compartilhar ID** para chamar os amigos.
+5. Toque em **Abrir jogo** e carregue o seu personagem em **Continuar Jogo**.
+
+<div align="center"><img src="../3.1/criar.gif" width="760" alt="Criando uma sala"></div>
+
+| Opção da sala | O que faz |
+|---|---|
+| **Servidor autoritativo** | O servidor controla inimigos, dano, vida, experiência e loot. Se quem criou a sala cair, os inimigos não reiniciam |
+| **Inimigos mais fortes com mais jogadores** | Deixa a luta equilibrada em grupo. Desmarque para jogar com a vida normal |
+
+## 🚪 Entrar em uma sala
+
+**Pela lista:** toque em **Salas disponíveis**, escolha a sala e toque em **Entrar**. Dá para filtrar por nome, anfitrião, país e salas com ou sem senha.
+
+<div align="center"><img src="../3.1/img/sala-lista.jpg" width="720" alt="Sala na lista"></div>
+
+**Pelo ID:** cole o código que seu amigo mandou em **Room ID (entrar)**, coloque a senha se houver, e toque em **Entrar na sala**.
+
+<div align="center"><img src="../3.1/img/sala-criar.jpg" width="720" alt="Campos para criar e entrar"></div>
+
+Depois é só abrir o jogo e carregar o personagem. Cada sala comporta até **4 jogadores**, cada um com o seu companheiro.
+
+## 🎮 Dentro do jogo
+
+Todos se veem em tempo real, com nome, vida, armas, magias e companheiros. A experiência e o loot vão para quem derrotou o inimigo.
+
+<div align="center"><img src="../3.1/coop.gif" width="600" alt="Dois jogadores e seus companheiros contra um goblin"></div>
+
+Os botões do Multiplayer ficam na barra de baixo, longe do joystick:
+
+- **ITENS**: largar e pegar itens no chão.
+- **CHAT**: conversar com a sala, com o mundo e com os amigos.
+- **MP**: abrir o painel do Multiplayer sem sair da partida.
+
+## 🎬 Abertura e finais em vídeo
+
+<div align="center"><img src="img/abertura.jpg" width="820" alt="Cena da abertura animada"></div>
+
+- A **abertura** aparece só quando você cria um jogo novo. Carregar um jogo salvo vai direto para o mapa.
+- Cada um dos **3 finais** tem um vídeo com narração própria.
+- A narração e as legendas seguem o idioma do jogo: português, inglês, espanhol ou russo.
+- Toque na tela para mostrar o botão **Pular**. O botão Voltar do celular também pula.
+- O som segue o volume de mídia do celular.
+- Depois do final da vitória, você continua jogando. Depois dos outros dois, o jogo volta ao menu principal, como no original.
+
+Ver a abertura: [Português](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.2/Exiled-Kingdoms-Multiplayer-intro-pt.mp4) · [English](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.2/Exiled-Kingdoms-Multiplayer-intro-en.mp4) · [Español](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.2/Exiled-Kingdoms-Multiplayer-intro-es.mp4) · [Русский](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.2/Exiled-Kingdoms-Multiplayer-intro-ru.mp4)
+
+<details><summary>⚠️ SPOILER: ver os 3 finais</summary>
+
+[Português](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.2/Exiled-Kingdoms-Multiplayer-SPOILER-endings-pt.mp4) · [English](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.2/Exiled-Kingdoms-Multiplayer-SPOILER-endings-en.mp4) · [Español](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.2/Exiled-Kingdoms-Multiplayer-SPOILER-endings-es.mp4) · [Русский](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.2/Exiled-Kingdoms-Multiplayer-SPOILER-endings-ru.mp4)
+
+</details>
+
+## 🎙️ Voz por proximidade
+
+O botão de **microfone** fica à direita de **MP**. Toque para falar e toque de novo para desligar.
+
+<div align="center"><img src="img/voz.jpg" width="820" alt="Botão de microfone e o nome de quem está falando"></div>
+
+- **Só a sua sala ouve.** De perto a voz chega alta; de longe ou em outro mapa, mais baixa.
+- O nome de quem está falando aparece na tela.
+- **Segure** o botão para silenciar um jogador ou parar de ouvir as vozes.
+- O microfone começa **desligado**. Ele também desliga quando você sai da sala ou do jogo, ou quando a tela apaga.
+- O jogo só pede a permissão do microfone no primeiro toque. Sem ela, o resto funciona normalmente.
+- A voz não é gravada.
+- Falar usa cerca de 4 KB de internet por segundo. Ouvir três pessoas falando ao mesmo tempo usa cerca de 12 KB por segundo.
+
+## 💬 Chats
+
+Toque em **CHAT** durante o jogo. As três conversas ficam em abas, sem sair da partida:
+
+| Aba | Com quem você fala |
+|---|---|
+| **Sala** | Quem está jogando com você |
+| **Mundial** | Todos os jogadores online |
+| **Privado** | Seus amigos, um a um |
+
+<div align="center"><img src="../3.1/img/chat.jpg" width="720" alt="Aba Sala, com mensagens traduzidas"></div>
+
+**Conversa privada:** abra a aba **Privado** e toque no amigo. Uma bolinha vermelha marca o que você ainda não leu.
+
+<div align="center"><img src="../3.1/img/chat-privado.jpg" width="720" alt="Conversa privada"></div>
+
+**Chat mundial:** também abre pelo painel do Multiplayer. Toque na foto ou no nome de alguém para ver o perfil.
+
+<div align="center"><img src="../3.1/img/chat-mundial.jpg" width="720" alt="Chat mundial"></div>
+
+## 🌐 Tradução automática
+
+Cada um escreve no seu idioma e todo mundo se entende. O jogo reconhece o idioma da mensagem e mostra a tradução no seu, na sala, no mundial e no privado.
+
+- **Ver original** mostra a mensagem como foi escrita.
+- O botão **🌐** no alto do chat liga e desliga a tradução.
+- Na primeira mensagem em um idioma novo, o jogo baixa o pacote dele sozinho (cerca de 30 MB, uma vez só, no Wi-Fi ou nos dados móveis).
+- A tradução é feita no próprio aparelho. Suas conversas não são enviadas a um site de tradução.
+
+## 👥 Amigos e perfis
+
+1. Toque na foto ou no nome de um jogador no chat, ou busque o nome dele em **Amigos**.
+2. No perfil, toque em **Adicionar amigo**.
+
+<div align="center"><img src="../3.1/img/perfil-jogador.jpg" width="760" alt="Perfil de outro jogador com o botão Adicionar amigo"></div>
+
+3. A outra pessoa recebe o pedido em **Amigos** e escolhe **Aceitar** ou **Recusar**. Você é avisado quando ela aceitar.
+
+<div align="center"><img src="../3.1/img/amigos-pedido.jpg" width="720" alt="Pedido de amizade"></div>
+
+O perfil mostra a ficha, o diário, as habilidades, a reputação e os equipamentos que o jogador publicou. Para mostrar os seus, abra **Meu perfil**, escolha o personagem e toque em **Publicar ficha**. **Retirar ficha** esconde de novo.
+
+## 🖼️ Foto de perfil
+
+Sua foto é o retrato do seu personagem. Se preferir outra, abra **Meu perfil**, toque em **Trocar foto** e escolha entre mais de 180 retratos do jogo. Ela aparece nos chats, na lista de amigos e no perfil.
+
+<div align="center"><img src="../3.1/img/foto-perfil.jpg" width="760" alt="Escolha da foto de perfil"></div>
+
+> Com uma conta, os outros jogadores veem a foto, o nome, a classe e o nível do seu personagem. O resto da ficha só aparece se você publicar.
+
+## 🔔 Notificações
+
+Chegou uma mensagem ou um pedido de amizade? O botão **MULTIPLAYER** do menu fica verde com o número:
+
+<div align="center"><img src="../3.1/img/menu-aviso.jpg" width="760" alt="Menu com notificação"></div>
+
+Durante o jogo, o aviso aparece no alto da tela, já traduzido, e o botão **CHAT** fica vermelho com a quantidade:
+
+<div align="center"><img src="../3.1/img/aviso-jogo.jpg" width="760" alt="Aviso de mensagem durante o jogo"></div>
+
+Avisos importantes do criador do mod aparecem para todos que estão com o jogo aberto. Quem estava fora vê ao voltar:
+
+<div align="center"><img src="../3.1/img/aviso-geral.jpg" width="760" alt="Aviso geral do criador do mod"></div>
+
+## 🎒 Largar e pegar itens
+
+1. Toque em **ITENS**.
+2. Escolha de onde sai o item: **Mochila**, **Equipado**, os **4 cofres**, a **Bolsa de Contenção** ou os baús.
+3. Ajuste a quantidade e toque em **Largar**. O item cai no chão como um saco de loot.
+4. Quem estiver perto abre **No chão** e toca em **Pegar**.
+
+<div align="center"><img src="../3.1/itens.gif" width="760" alt="Largando e pegando itens"></div>
+
+## 🐺 Inimigos mais fortes em grupo
+
+Quanto mais gente na sala, mais resistentes os inimigos. O **nível não muda**, então a experiência e as gemas continuam iguais.
+
+| Jogadores | Vida dos inimigos | Dano dos inimigos |
+|---|---|---|
+| 1 | normal | normal |
+| 2 | +60% | +10% |
+| 3 | +120% | +20% |
+| 4 | +180% | +30% |
+
+Em grupo, cada companheiro soma mais 15% de vida. Quando alguém sai, os inimigos voltam ao valor certo depois de uns 10 segundos.
+
+## 🏟️ Arena PvP
+
+1. Vá ao **Vale Lannegar** e fale com o **Mestre da Arena**, perto da fogueira.
+2. Escolha **"Quero lutar!"**. Com 2 ou mais na fila, a contagem de 15 segundos começa.
+3. Seus itens ficam guardados. Na sala de preparo, pegue e equipe as armas da arena em 30 segundos.
+4. **LUTEM!** O último de pé vence e leva 100 de ouro e uma Poção de Cura Leve.
+5. Quem cai assiste ao resto da luta. No fim, todos voltam com os próprios itens.
+
+<div align="center">
+<img src="../3.1/img/arena-mestre.jpg" width="720" alt="Mestre da Arena"><br><br>
+<img src="../3.1/img/arena-preparo.jpg" width="720" alt="Sala de preparo"><br><br>
+<img src="../3.1/arena.gif" width="600" alt="Luta na arena">
+</div>
+
+Para a luta ser justa, os MODS ficam **bloqueados** na fila e na arena.
+
+---
+
+# 🧩 MODS e melhorias
+
+## 🧪 Menu MODS
+
+Toque no seu retrato e depois em **MODS**. Tudo começa **desligado**, e a escolha fica salva em cada personagem.
+
+<div align="center"><img src="../3.1/mods.gif" width="760" alt="Menu MODS"></div>
+
+| MOD | O que faz |
+|---|---|
+| **Mana infinita** | A mana não acaba |
+| **Recarga rápida** | As habilidades voltam mais depressa |
+| **XP x3** | Triplica a experiência |
+| **Moedas infinitas** | O ouro não acaba |
+| **+1 SP/AP** | Coloca um botão **+1** nas telas de Habilidades e Atributos |
+| **Sem dano** | Seu personagem não perde vida |
+| **Teleporte** | Coloca o portal na barra de baixo |
+| **Reputação** | Coloca **-10** e **+10** em cada facção |
+
+Nas salas com **Servidor autoritativo**, Sem dano, Mana infinita, Recarga rápida e XP x3 ficam bloqueados.
+
+**Também valem para o seu companheiro:** +1 SP/AP, Sem dano, Mana infinita, Recarga rápida e XP x3. Para dar pontos a ele, abra a ficha do companheiro e use o botão **+1**.
+
+## ⚒️ Melhorar itens até +10
+
+Abra o perfil, toque em um item equipado e depois em **MELHORAR**. O jogo mostra o custo antes de confirmar e, se faltar material, diz onde conseguir.
+
+<div align="center">
+<img src="../3.1/melhorar.gif" width="760" alt="Melhorando um item"><br><br>
+<img src="../3.1/img/onde-conseguir.jpg" width="720" alt="Onde conseguir os materiais">
+</div>
+
+- **Armas** ganham dano, **armaduras** ganham proteção e **acessórios** ganham vida.
+- As gemas caem de monstros: 5% a 10% nos comuns, 25% nos fortes, 60% em minichefes e 100% em chefes.
+- 👉 [Veja a tabela com os monstros, as gemas e os custos](drops.pt-BR.md)
+
+## 🔐 Os 4 cofres, de qualquer lugar
+
+No perfil, toque no ícone do cofre ao lado do companheiro. Dá para guardar e retirar itens nos quatro cofres sem voltar à cidade.
+
+<div align="center"><img src="../3.1/cofres.gif" width="700" alt="Usando os cofres"></div>
+
+## 🌀 Teleporte para 16 cidades
+
+Ligue **Teleporte** em MODS e toque no portal da barra de baixo: Nova Garand, Freetown, Nivarian, Icemist, Lannegar, Kingsbridge, Nova Anthur, Porto Malan, Jabal, Sydarun, Whitetower, Solliga, Friguld, Fögas, Rhoneis e Lamis.
+
+<div align="center"><img src="../3.1/teleporte.gif" width="760" alt="Teleporte"></div>
+
+## 🤝 Reputação
+
+Com o MOD ligado, a tela de **Reputação** mostra todas as facções e cidades, com botões para subir ou descer.
+
+<div align="center"><img src="../3.1/reputacao.gif" width="760" alt="Mudando a reputação"></div>
+
+## 📈 Atributos e habilidades
+
+Com **+1 SP/AP** ligado, um botão **+1** soma pontos direto nas telas de Atributos e de Habilidades.
+
+<div align="center">
+<img src="../3.1/img/atributos.jpg" width="49%" alt="Atributos">
+<img src="../3.1/img/habilidades.jpg" width="49%" alt="Habilidades">
+</div>
+
+## 🎚️ Dificuldade a qualquer momento
+
+No menu de pausa, use **Aumentar dificuldade** ou **Diminuir dificuldade**. Numa sala, só o anfitrião muda, e vale para todos.
+
+<div align="center"><img src="../3.1/dificuldade.gif" width="760" alt="Mudando a dificuldade"></div>
+
+## 📰 Novidades e vídeos dentro do jogo
+
+O botão **Novidades e vídeos** do menu mostra o que mudou em cada versão, os vídeos dos nossos canais e os dos **canais parceiros**. Quando sair uma versão nova, o jogo avisa e atualiza com um toque. Quando sai um vídeo novo, o botão mostra um número e o vídeo ganha a marca **NOVO**.
+
+<div align="center"><img src="../3.1/novidades.gif" width="700" alt="Novidades e vídeos"></div>
+
+## 💾 Backup dos jogos salvos
+
+Em **Continuar**, toque no botão de backup.
+
+<div align="center"><img src="img/backup.jpg" width="820" alt="Janela de backup"></div>
+
+- **Exportar para um arquivo** salva o **EK.bak** na pasta que você escolher.
+- **Restaurar de um arquivo** abre um EK.bak de qualquer pasta do celular. O jogo confere o arquivo e pede confirmação, porque os jogos atuais são substituídos.
+- Acabou de instalar e ainda não tem nenhum jogo? **Continuar Jogo** abre do mesmo jeito, para você restaurar.
+
+## 🌍 Quatro idiomas
+
+Tudo que o mod adicionou aparece em **português, inglês, espanhol ou russo**, conforme o idioma escolhido no jogo.
+
+<div align="center"><img src="../3.1/img/idiomas.jpg" width="820" alt="O mesmo menu em quatro idiomas"></div>
+
+---
+
+# ❓ Dúvidas frequentes
+
+**Preciso de VPN, Hamachi, ZeroTier ou Radmin?** Não. Basta ter internet.
+
+**Meu amigo fala outro idioma. Dá para conversar?** Dá. As mensagens são traduzidas automaticamente.
+
+**Quem está na 3.1 ouve a voz?** Não. Continua na mesma sala, mas só fala e ouve quem tem a 3.2.
+
+**Vejo só uma letra no lugar da foto de alguém.** Essa pessoa joga sem conta ou ainda não atualizou para a 3.1.
+
+**Preciso estar na mesma rede Wi-Fi?** Não. Cada um pode estar na sua casa, até em dados móveis.
+
+**Perco meu progresso ao voltar para o jogo solo?** Não. O multiplayer usa o mesmo personagem e o mesmo save do jogo solo. Só lembre de salvar antes de sair.
+
+**Atualizar da 3.0 ou da 3.1 apaga meus saves?** Não, a 3.2 instala por cima. Quem vem da 1.0 ou 2.0 instala como um app novo, ao lado do antigo.
+
+**Posso ter o jogo original instalado junto?** Pode. O mod usa um pacote próprio.
+
+**Achou um erro?** [Abra uma issue](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/issues) com um print e diga em que mapa aconteceu.

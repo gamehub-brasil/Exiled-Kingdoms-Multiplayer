@@ -11,9 +11,9 @@
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Languages](https://img.shields.io/badge/Languages-EN%20%7C%20PT%20%7C%20ES%20%7C%20RU-8b5a2b?style=for-the-badge)
 
-<img src="docs/3.1/img/menu.jpg" width="860" alt="Exiled Kingdoms Multiplayer 3.1 main menu">
+<img src="docs/3.2/img/menu.jpg" width="860" alt="Exiled Kingdoms Multiplayer 3.2 main menu">
 
-### [⬇️ Download the latest version](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/latest) · [📖 Full guide with pictures](docs/3.1/README.md) · [🎬 Video](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.1/Exiled-Kingdoms-Multiplayer-3.1-demo.mp4)
+### [⬇️ Download the latest version](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/latest) · [📖 Full guide with pictures](docs/3.2/README.md) · [🎬 Video](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.2/Exiled-Kingdoms-Multiplayer-3.2-demo.mp4)
 
 *The pictures show the game in Portuguese. Everything also appears in English, Spanish and Russian.*
 
@@ -37,6 +37,18 @@
 Up to **4 players** per room, each with a companion. Enemies get stronger as more players join.
 
 <div align="center"><img src="docs/3.1/coop.gif" width="640" alt="Two players and their companions fighting a goblin"></div>
+
+### 🎬 Animated intro and endings
+A new game starts with an animated intro, and each of the 3 endings has its own video. Narration and subtitles come in English, Portuguese, Spanish and Russian, following the language of the game.
+
+<div align="center"><img src="docs/3.2/img/abertura.jpg" width="760" alt="Scene from the animated intro"></div>
+
+Watch the intro: [Português](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.2/Exiled-Kingdoms-Multiplayer-intro-pt.mp4) · [English](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.2/Exiled-Kingdoms-Multiplayer-intro-en.mp4) · [Español](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.2/Exiled-Kingdoms-Multiplayer-intro-es.mp4) · [Русский](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/download/Exiled-Kingdoms-Multiplayer-3.2/Exiled-Kingdoms-Multiplayer-intro-ru.mp4)
+
+### 🎙️ Proximity voice
+Tap the **microphone**, to the right of **MP**, and talk to your room. Nearby voices are loud and distant ones are quieter. It starts off and nothing is recorded.
+
+<div align="center"><img src="docs/3.2/img/voz.jpg" width="760" alt="Microphone button and the name of who is talking"></div>
 
 ### Chat with automatic translation
 Three tabs inside the game: **Room**, **World** and **Private**. Everyone writes in their own language and you read it in yours.
@@ -70,7 +82,7 @@ Everything starts **off**. Turn on only what you want, for each character.
 | Feature | What it does |
 |---|---|
 | 🧪 **MODS menu** | Infinite mana, Fast cooldown, XP x3, Infinite coins, +1 SP/AP, No damage, Teleport and Reputation |
-| ⚒️ **Upgrade items up to +10** | Use gems dropped by monsters. [See which ones and the chances](docs/3.1/drops.md) |
+| ⚒️ **Upgrade items up to +10** | Use gems dropped by monsters. [See which ones and the chances](docs/3.2/drops.md) |
 | 🔐 **4 vaults** | Store and take items from anywhere |
 | 🌀 **Teleport** | Travel to 16 towns |
 | 🎚️ **Difficulty** | Raise or lower it at any time |
@@ -81,7 +93,7 @@ Everything starts **off**. Turn on only what you want, for each character.
 <img src="docs/3.1/teleporte.gif" width="49%" alt="Teleport">
 </div>
 
-### 👉 [See the full guide, with every feature](docs/3.1/README.md)
+### 👉 [See the full guide, with every feature](docs/3.2/README.md)
 
 ## 🧙 Extra content
 
@@ -92,7 +104,7 @@ Everything starts **off**. Turn on only what you want, for each character.
 
 **Can I keep the original game installed?** Yes. The mod is a separate app.
 
-**Does updating from 3.0 erase my saves?** No. 3.1 installs over it and keeps everything.
+**Does updating from 3.0 or 3.1 erase my saves?** No. 3.2 installs over it and keeps everything.
 
 **Can I play alone?** Yes. Solo play works as before, with the MODS and upgrades.
 
@@ -105,6 +117,14 @@ Everything starts **off**. Turn on only what you want, for each character.
 <div align="center">
 
 **Based on Exiled Kingdoms**
+
+**Original game: David Ballestrino (4 Dimension Games)**
+
+**Multiplayer: Treluz**
+
+**Voice: Opus codec, by Xiph.Org and contributors (BSD license)**
+
+**Narration: Piper (cadu and denis, CC0) and Kokoro (Apache 2.0) voices · Title font: Cinzel (OFL)**
 
 **Sprites taken from the Sorrow Mod**
 
