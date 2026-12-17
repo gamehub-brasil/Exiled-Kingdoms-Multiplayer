@@ -1,6 +1,6 @@
 <div align="center">
 
-**🇬🇧 English** · [🇧🇷 Português](README.pt-BR.md)
+**🇬🇧 English** · [🇧🇷 Português](README.pt-BR.md) · Guide: [🇪🇸 Español](docs/3.4/README.es.md) · [🇷🇺 Русский](docs/3.4/README.ru.md)
 
 # ⚔️ Exiled Kingdoms Multiplayer
 
@@ -11,11 +11,11 @@
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Languages](https://img.shields.io/badge/Languages-EN%20%7C%20PT%20%7C%20ES%20%7C%20RU-8b5a2b?style=for-the-badge)
 
-<img src="docs/3.3/img/menu.jpg" width="860" alt="Exiled Kingdoms Multiplayer 3.3 main menu">
+<img src="docs/3.4/img/menu-en.jpg" width="860" alt="Exiled Kingdoms Multiplayer 3.4 main menu">
 
-### [⬇️ Download the latest version](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/latest) · [📖 Full guide with pictures](docs/3.3/README.md) · [🎬 Video](https://youtu.be/PCzhqr3X9IE)
+### [⬇️ Download the latest version](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/latest) · [📖 Full guide with pictures](docs/3.4/README.md) · [🎬 Video](https://youtu.be/PCzhqr3X9IE)
 
-*The pictures show the game in Portuguese. Everything also appears in English, Spanish and Russian.*
+*Most pictures show the game in Portuguese. Everything also appears in English, Spanish and Russian.*
 
 </div>
 
@@ -34,9 +34,14 @@
 ## 🌐 Multiplayer
 
 ### Adventure as a group
-Up to **4 players** per room, each with a companion. Enemies get stronger as more players join.
+Up to **4 players** per room, each with a companion. Enemies get stronger as more players join. Everyone who deals damage gets the **full XP**.
 
 <div align="center"><img src="docs/3.1/coop.gif" width="640" alt="Two players and their companions fighting a goblin"></div>
+
+### ✨ Group skills and combos
+Healing, blessings and other skills reach nearby players. When two players hit the same enemy, **ice + melee hit** and **fire + lightning** become combos.
+
+<div align="center"><img src="docs/3.4/img/combo-en.jpg" width="760" alt="Fire and lightning combo between two players"></div>
 
 ### 🎬 Animated intro and endings
 A new game starts with an animated intro, and each of the 3 endings has its own video. Narration and subtitles come in English, Portuguese, Spanish and Russian, following the language of the game.
@@ -82,18 +87,19 @@ Everything starts **off**. Turn on only what you want, for each character.
 | Feature | What it does |
 |---|---|
 | 🧪 **MODS menu** | Infinite mana, Fast cooldown, XP x3, Infinite coins, +1 SP/AP, No damage, Teleport and Reputation |
-| ⚒️ **Upgrade items up to +10** | Use gems dropped by monsters. [See which ones and the chances](docs/3.3/drops.md) |
+| ⚒️ **Upgrade items up to +10** | Use gems dropped by monsters. [See which ones and the chances](docs/3.4/drops.md) |
 | 🔐 **4 vaults** | Store and take items from anywhere |
 | 🌀 **Teleport** | Travel to 16 towns |
 | 🎚️ **Difficulty** | Raise or lower it at any time |
 | 📰 **News and videos** | Updates and videos inside the game, with one-tap updating |
+| 💾 **Protected saves** | From 3.4 on, a copy is kept before every update the game makes |
 
 <div align="center">
 <img src="docs/3.1/melhorar.gif" width="49%" alt="Upgrading an item">
 <img src="docs/3.1/teleporte.gif" width="49%" alt="Teleport">
 </div>
 
-### 👉 [See the full guide, with every feature](docs/3.3/README.md)
+### 👉 [See the full guide, with every feature](docs/3.4/README.md)
 
 ## 🧙 Extra content
 
@@ -104,7 +110,7 @@ Everything starts **off**. Turn on only what you want, for each character.
 
 **Can I keep the original game installed?** Yes. The mod is a separate app.
 
-**Does updating erase my saves?** No. 3.3 installs over 3.0, 3.1 and 3.2 and keeps everything.
+**Does updating erase my saves?** No. 3.4 installs over 3.0, 3.1, 3.2 and 3.3 and keeps everything. Just do not uninstall the game: that deletes your saved games.
 
 **Can I play alone?** Yes. Solo play works as before, with the MODS and upgrades.
 

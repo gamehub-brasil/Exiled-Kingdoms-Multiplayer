@@ -1,6 +1,6 @@
 <div align="center">
 
-[🇬🇧 English](README.md) · **🇧🇷 Português**
+[🇬🇧 English](README.md) · **🇧🇷 Português** · Guia: [🇪🇸 Español](docs/3.4/README.es.md) · [🇷🇺 Русский](docs/3.4/README.ru.md)
 
 # ⚔️ Exiled Kingdoms Multiplayer
 
@@ -11,9 +11,9 @@
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Idiomas](https://img.shields.io/badge/Idiomas-PT%20%7C%20EN%20%7C%20ES%20%7C%20RU-8b5a2b?style=for-the-badge)
 
-<img src="docs/3.3/img/menu.jpg" width="860" alt="Menu principal do Exiled Kingdoms Multiplayer 3.3">
+<img src="docs/3.4/img/menu-pt.jpg" width="860" alt="Menu principal do Exiled Kingdoms Multiplayer 3.4">
 
-### [⬇️ Baixar a versão mais nova](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/latest) · [📖 Guia completo com imagens](docs/3.3/README.pt-BR.md) · [🎬 Vídeo](https://youtu.be/PCzhqr3X9IE)
+### [⬇️ Baixar a versão mais nova](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/latest) · [📖 Guia completo com imagens](docs/3.4/README.pt-BR.md) · [🎬 Vídeo](https://youtu.be/PCzhqr3X9IE)
 
 </div>
 
@@ -32,9 +32,14 @@
 ## 🌐 Multiplayer
 
 ### Aventura em grupo
-Até **4 jogadores** por sala, cada um com o seu companheiro. Com mais gente, os inimigos ficam mais fortes.
+Até **4 jogadores** por sala, cada um com o seu companheiro. Com mais gente, os inimigos ficam mais fortes. Todos que causam dano ganham a **XP inteira**.
 
 <div align="center"><img src="docs/3.1/coop.gif" width="640" alt="Dois jogadores e seus companheiros contra um goblin"></div>
+
+### ✨ Habilidades de grupo e combos
+Cura, bênçãos e outras habilidades alcançam os jogadores próximos. Quando dois jogadores acertam o mesmo inimigo, **gelo + golpe corpo a corpo** e **fogo + raio** viram combos.
+
+<div align="center"><img src="docs/3.4/img/combo-pt.jpg" width="760" alt="Combo de fogo e raio entre dois jogadores"></div>
 
 ### 🎬 Abertura e finais em vídeo
 Um jogo novo começa com uma abertura animada, e cada um dos 3 finais tem o seu próprio vídeo. Narração e legendas em português, inglês, espanhol e russo, no idioma do jogo.
@@ -80,18 +85,19 @@ Tudo começa **desligado**. Ligue só o que quiser, em cada personagem.
 | Recurso | O que faz |
 |---|---|
 | 🧪 **Menu MODS** | Mana infinita, Recarga rápida, XP x3, Moedas infinitas, +1 SP/AP, Sem dano, Teleporte e Reputação |
-| ⚒️ **Melhorar itens até +10** | Use gemas que caem de monstros. [Veja quais e as chances](docs/3.3/drops.pt-BR.md) |
+| ⚒️ **Melhorar itens até +10** | Use gemas que caem de monstros. [Veja quais e as chances](docs/3.4/drops.pt-BR.md) |
 | 🔐 **4 cofres** | Guarde e retire itens de qualquer lugar |
 | 🌀 **Teleporte** | Viaje para 16 cidades |
 | 🎚️ **Dificuldade** | Aumente ou diminua a qualquer momento |
 | 📰 **Novidades e vídeos** | Atualizações e vídeos dentro do jogo, com atualização em um toque |
+| 💾 **Jogos salvos protegidos** | A partir da 3.4, uma cópia é guardada antes de cada atualização feita pelo jogo |
 
 <div align="center">
 <img src="docs/3.1/melhorar.gif" width="49%" alt="Melhorando um item">
 <img src="docs/3.1/teleporte.gif" width="49%" alt="Teleporte">
 </div>
 
-### 👉 [Ver o guia completo, com todos os recursos](docs/3.3/README.pt-BR.md)
+### 👉 [Ver o guia completo, com todos os recursos](docs/3.4/README.pt-BR.md)
 
 ## 🧙 Conteúdo extra
 
@@ -102,7 +108,7 @@ Tudo começa **desligado**. Ligue só o que quiser, em cada personagem.
 
 **Posso ter o jogo original instalado junto?** Pode. O mod é um aplicativo separado.
 
-**Atualizar apaga meus saves?** Não. A 3.3 instala por cima da 3.0, da 3.1 e da 3.2 e mantém tudo.
+**Atualizar apaga meus saves?** Não. A 3.4 instala por cima da 3.0, da 3.1, da 3.2 e da 3.3 e mantém tudo. Só não desinstale o jogo: isso apaga os jogos salvos.
 
 **Posso jogar sozinho?** Pode. O modo solo continua igual, com os MODS e as melhorias.
 
