@@ -125,6 +125,8 @@ Quando dois jogadores diferentes acertam o mesmo inimigo em até **4 segundos**,
 | **Gelo + golpe corpo a corpo** | Dano extra e inimigo mais lento |
 | **Fogo + raio** | Uma pequena explosão que atinge os inimigos em volta |
 
+<p align="center"><img src="img/combo-gelo-golpe.gif" width="410" alt="Combo de gelo e golpe corpo a corpo"> <img src="img/combo-fogo-raio.gif" width="410" alt="Combo de fogo e raio"></p>
+
 <div align="center"><img src="img/combo-pt.jpg" width="820" alt="Combo de fogo e raio entre dois jogadores"></div>
 
 - O dano extra é de 25%.

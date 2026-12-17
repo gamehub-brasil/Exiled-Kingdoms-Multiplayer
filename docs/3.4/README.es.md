@@ -127,6 +127,8 @@ Cuando dos jugadores diferentes golpean al mismo enemigo en un máximo de **4 se
 | **Hielo + golpe cuerpo a cuerpo** | Daño extra y un enemigo más lento |
 | **Fuego + rayo** | Una pequeña explosión que alcanza a los enemigos de alrededor |
 
+<p align="center"><img src="img/combo-gelo-golpe.gif" width="410" alt="Combo de hielo y golpe cuerpo a cuerpo"> <img src="img/combo-fogo-raio.gif" width="410" alt="Combo de fuego y rayo"></p>
+
 <div align="center"><img src="img/combo-en.jpg" width="820" alt="Combo de fuego y rayo entre dos jugadores"></div>
 
 - El daño extra es del 25%.

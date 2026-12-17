@@ -127,6 +127,8 @@ When two different players hit the same enemy within **4 seconds**, their attack
 | **Ice + melee hit** | Extra damage and a slower enemy |
 | **Fire + lightning** | A small blast that hits the enemies around it |
 
+<p align="center"><img src="img/combo-gelo-golpe.gif" width="410" alt="Ice and melee combo"> <img src="img/combo-fogo-raio.gif" width="410" alt="Fire and lightning combo"></p>
+
 <div align="center"><img src="img/combo-en.jpg" width="820" alt="Fire and lightning combo between two players"></div>
 
 - The extra damage is 25%.
