@@ -423,6 +423,7 @@ Avisos importantes do criador do mod aparecem para todos que estão com o jogo a
 Com o jogo fechado ou em segundo plano, o celular avisa como um app de mensagens:
 
 - **Mensagens privadas** dos seus amigos. Com o jogo fechado, podem levar alguns minutos para chegar: quem decide a hora de conferir é o Android.
+- **Lembretes da guerra:** o jogo da Copa da sua facção (20 minutos antes) e o Calendário de Selos às 20h, se você ainda não resgatou.
 - Toque na notificação para abrir o jogo.
 
 <div align="center"><img src="img/notificacao.jpg" width="540" alt="Notificação de mensagem privada"></div>
@@ -612,7 +613,7 @@ Tudo que o mod adicionou aparece em **português, inglês, espanhol ou russo**, 
 
 **Perco meu progresso ao voltar para o jogo solo?** Não. O multiplayer usa o mesmo personagem e o mesmo save do jogo solo. Só lembre de salvar antes de sair.
 
-**Atualizar apaga meus saves?** Não. Quem tem qualquer versão da 3.0 à 3.5 instala a 4.0 por cima. Quem vem da 1.0 ou 2.0 instala como um app novo, ao lado do antigo.
+**Atualizar apaga meus saves?** Não. Quem tem qualquer versão da 3.0 à 4.0 instala a 4.1 por cima. Quem vem da 1.0 ou 2.0 instala como um app novo, ao lado do antigo.
 
 **Meu celular é de 32 bits. Funciona?** A partir da 4.0, o jogo também instala em celulares 32 bits (armeabi-v7a).
 

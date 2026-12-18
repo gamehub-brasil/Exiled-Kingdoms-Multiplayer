@@ -425,6 +425,7 @@ Los avisos importantes del creador del mod aparecen para todos los que tienen el
 Con el juego cerrado o en segundo plano, el teléfono avisa como una app de mensajes:
 
 - **Mensajes privados** de tus amigos. Con el juego cerrado, pueden tardar unos minutos: Android decide cuándo comprobar.
+- **Recordatorios de la guerra:** el partido de la Copa de tu facción (20 minutos antes) y el Calendario de Sellos a las 20 h, si aún no lo reclamaste.
 - Toca la notificación para abrir el juego.
 
 <div align="center"><img src="img/notificacao.jpg" width="540" alt="Notificación de mensaje privado"></div>
@@ -614,7 +615,7 @@ Todo lo que añade el mod aparece en **español, portugués, inglés o ruso**, s
 
 **¿Pierdo mi progreso al volver al juego en solitario?** No. El multijugador usa el mismo personaje y la misma partida que el juego en solitario. Solo recuerda guardar antes de salir.
 
-**¿Actualizar borra mis partidas?** No. Si tienes cualquier versión de la 3.0 a la 3.5, la 4.0 se instala encima. Si vienes de la 1.0 o la 2.0, se instala como una aplicación nueva, junto a la anterior.
+**¿Actualizar borra mis partidas?** No. Si tienes cualquier versión de la 3.0 a la 4.0, la 4.1 se instala encima. Si vienes de la 1.0 o la 2.0, se instala como una aplicación nueva, junto a la anterior.
 
 **Mi teléfono es de 32 bits. ¿Funciona?** Desde la 4.0, el juego también se instala en teléfonos de 32 bits (armeabi-v7a).
 

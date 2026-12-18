@@ -425,6 +425,7 @@ Important announcements from the mod's creator appear for everyone who has the g
 With the game closed or in the background, your phone lets you know, like a messaging app:
 
 - **Private messages** from your friends. With the game closed, they may take a few minutes to arrive: Android decides when to check.
+- **War reminders:** your faction's Cup match (20 minutes before) and the Seal Calendar at 8 PM, if you have not claimed it yet.
 - Tap the notification to open the game.
 
 <div align="center"><img src="img/notificacao.jpg" width="540" alt="Private message notification"></div>
@@ -614,7 +615,7 @@ Everything the mod adds appears in **English, Portuguese, Spanish or Russian**, 
 
 **Do I lose progress when I go back to single player?** No. Multiplayer uses the same character and the same save as the solo game. Just remember to save before leaving.
 
-**Does updating delete my saves?** No. If you have any version from 3.0 to 3.5, 4.0 installs over it. If you come from 1.0 or 2.0, it installs as a new app next to the old one.
+**Does updating delete my saves?** No. If you have any version from 3.0 to 4.0, 4.1 installs over it. If you come from 1.0 or 2.0, it installs as a new app next to the old one.
 
 **My phone is 32-bit. Does it work?** From 4.0 on, the game also installs on 32-bit phones (armeabi-v7a).
 
