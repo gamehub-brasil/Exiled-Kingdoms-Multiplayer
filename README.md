@@ -1,6 +1,6 @@
 <div align="center">
 
-**🇬🇧 English** · [🇧🇷 Português](README.pt-BR.md) · Guide: [🇪🇸 Español](docs/3.5/README.es.md) · [🇷🇺 Русский](docs/3.5/README.ru.md)
+**🇬🇧 English** · [🇧🇷 Português](README.pt-BR.md) · Guide: [🇪🇸 Español](docs/4.0/README.es.md) · [🇷🇺 Русский](docs/4.0/README.ru.md)
 
 # ⚔️ Exiled Kingdoms Multiplayer
 
@@ -9,18 +9,18 @@
 [![Version](https://img.shields.io/github/v/release/gamehub-brasil/Exiled-Kingdoms-Multiplayer?style=for-the-badge&label=Version&color=c9a227)](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/gamehub-brasil/Exiled-Kingdoms-Multiplayer/total?style=for-the-badge&label=Downloads&color=2e7d32)](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases)
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Languages](https://img.shields.io/badge/Languages-EN%20%7C%20PT%20%7C%20ES%20%7C%20RU-8b5a2b?style=for-the-badge)
+![Languages](https://img.shields.io/badge/Languages-EN%20%7C%20PT%20%7C%20ES%20%7C%20RU%20%7C%20DE%20%7C%20PL%20%7C%20IT%20%7C%20CS%20%7C%20TR-8b5a2b?style=for-the-badge)
 
-<img src="docs/3.4/img/menu-en.jpg" width="860" alt="Exiled Kingdoms Multiplayer 3.5 main menu">
+<img src="docs/3.4/img/menu-en.jpg" width="860" alt="Exiled Kingdoms Multiplayer main menu">
 
-### [⬇️ Download the latest version](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/latest) · [📖 Full guide with pictures](docs/3.5/README.md) · [🎬 Video](https://youtu.be/PCzhqr3X9IE)
+### [⬇️ Download the latest version](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/latest) · [📖 Full guide with pictures](docs/4.0/README.md) · [🎬 Video](https://youtu.be/PCzhqr3X9IE)
 
 *Most pictures show the game in Portuguese. Everything also appears in English, Spanish and Russian.*
 
 </div>
 
 > ### 🌐 No VPN and no third-party apps
-> You don't need a VPN, Hamachi, ZeroTier or Radmin. Every player stays at home, on Wi-Fi or mobile data, and joins the room from the game itself. No internet? [You can still play](docs/3.5/README.md#-play-without-internet) on the same Wi-Fi network.
+> You don't need a VPN, Hamachi, ZeroTier or Radmin. Every player stays at home, on Wi-Fi or mobile data, and joins the room from the game itself. No internet? [You can still play](docs/4.0/README.md#-play-without-internet) on the same Wi-Fi network.
 
 ## 🚀 Start in 4 steps
 
@@ -30,6 +30,16 @@
 4. Tap **Open game** and load your character.
 
 <div align="center"><img src="docs/3.1/criar.gif" width="760" alt="Creating a room"></div>
+
+## ⚔️ Faction War, new in 4.0
+
+Swear loyalty to one of **8 factions** and fight for it. Earn **War Seals** in the arena, in the weekly **Faction Cup**, against the **Boss** and the **Horde of the day**, and in the **Saturday Tournament**. Spend them in the War shop on items found nowhere else and on **8 new techniques**, with a preview on your own character.
+
+<p align="center"><img src="docs/4.0/img/tec-meteoro.gif" width="410" alt="Meteor Shower"> <img src="docs/4.0/img/tec-pisao.gif" width="410" alt="Seismic Stomp"></p>
+
+<div align="center"><img src="docs/4.0/img/copa-en.jpg" width="760" alt="Faction Cup bracket"></div>
+
+👉 [How the Faction War works](docs/4.0/README.md#%EF%B8%8F-faction-war)
 
 ## 🌐 Multiplayer
 
@@ -87,7 +97,7 @@ Everything starts **off**. Turn on only what you want, for each character.
 | Feature | What it does |
 |---|---|
 | 🧪 **MODS menu** | Infinite mana, Fast cooldown, XP x3, Infinite coins, +1 SP/AP, No damage, Teleport and Reputation |
-| ⚒️ **Upgrade items up to +10** | Use gems dropped by monsters. [See which ones and the chances](docs/3.5/drops.md) |
+| ⚒️ **Upgrade items up to +10** | Use gems dropped by monsters. [See which ones and the chances](docs/4.0/drops.md) |
 | 🔐 **4 vaults** | Store and take items from anywhere |
 | 🌀 **Teleport** | Travel to 16 towns |
 | 🎚️ **Difficulty** | Raise or lower it at any time |
@@ -99,7 +109,7 @@ Everything starts **off**. Turn on only what you want, for each character.
 <img src="docs/3.1/teleporte.gif" width="49%" alt="Teleport">
 </div>
 
-### 👉 [See the full guide, with every feature](docs/3.5/README.md)
+### 👉 [See the full guide, with every feature](docs/4.0/README.md)
 
 ## 🧙 Extra content
 
@@ -110,7 +120,9 @@ Everything starts **off**. Turn on only what you want, for each character.
 
 **Can I keep the original game installed?** Yes. The mod is a separate app.
 
-**Does updating erase my saves?** No. 3.5 installs over any version from 3.0 to 3.4 and keeps everything. Just do not uninstall the game: that deletes your saved games.
+**Does updating erase my saves?** No. 4.0 installs over any version from 3.0 to 3.5 and keeps everything. Just do not uninstall the game: that deletes your saved games.
+
+**Does it work on 32-bit phones?** Yes, from 4.0 on.
 
 **Can I play alone?** Yes. Solo play works as before, with the MODS and upgrades.
 
