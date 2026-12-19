@@ -15,6 +15,8 @@
 
 **⚔️ Novo na 4.0:** [Guerra das Facções](#%EF%B8%8F-guerra-das-facções) · [Facção](#-escolher-a-facção) · [Selos](#-selos-de-guerra-e-calendário) · [Loja](#-loja-da-guerra) · [Técnicas](#-técnicas) · [Copa](#-copa-das-facções) · [Eventos](#-eventos) · [Títulos](#-títulos) · [Ranking e Online](#-ranking-e-online) · [Asas](#-asas-ao-subir-de-nível) · [Notificações no celular](#-notificações-no-celular) · [Idiomas](#-idiomas)
 
+**🆕 Novo na 4.2:** [Marca de MODS](#-marca-de-mods) · [Corrida e Speedrun](#-corrida-ao-nível-máximo-e-speedrun) · [Discord](https://discord.gg/qwRy8R7dy) no menu do jogo
+
 | 🌐 Multiplayer | 🧩 MODS e melhorias |
 |---|---|
 | [Primeiro acesso](#-primeiro-acesso) | [Menu MODS](#-menu-mods) |
@@ -163,6 +165,7 @@ Cada título tem **um dono só**, até o próximo evento coroar outro. Ele apare
 | **Campeão do Torneio** | Quem vence o Torneio de sábado |
 | **Senhor da Guerra** | Quem mais derrubou rivais na Copa pela facção campeã |
 | **Matador de Chefes** | Quem mais pontuou no último Chefe do dia |
+| **Relâmpago** | Quem terminou o jogo mais rápido no Speedrun, até alguém bater o tempo |
 
 ## 📊 Ranking e Online
 
@@ -170,6 +173,15 @@ Cada título tem **um dono só**, até o próximo evento coroar outro. Ele apare
 - **Online:** quantos jogadores estão online agora, por facção, classe, nível e país. Atualiza sozinho a cada 20 segundos.
 
 <p align="center"><img src="img/ranking-pt.jpg" width="410" alt="Ranking das facções"> <img src="img/online-pt.jpg" width="410" alt="Jogadores online"></p>
+
+## 🏁 Corrida ao nível máximo e Speedrun
+
+Duas abas novas na Guerra, desde a 4.2. Só entram personagens **puros**, que nunca usaram MODS.
+
+- **Corrida:** quem chega mais rápido a cada nível (10, 20, 30…), contando o tempo de jogo do personagem, e os puros de nível mais alto. Seus personagens entram sozinhos quando você joga com a conta conectada.
+- **Speedrun:** em **Novo Jogo**, logo depois da abertura, o jogo oferece o **Modo Speedrun**: correr contra o tempo até qualquer um dos 3 finais, em Normal, Difícil ou Ironman. O tempo é o total jogado (mortes e recargas contam) e aparece na janela **MODS**.
+- Na run vale só o jogo original: sem MODS, Teleporte, cofre de qualquer lugar, Técnicas e entregas da Guerra, itens com gemas, loot extra do mod e salas multiplayer. Baixar a dificuldade ou abrir o personagem numa sala encerra a run, com aviso na tela.
+- O mais rápido leva o título **Relâmpago**.
 
 ## 🌟 Asas ao subir de nível
 
@@ -493,6 +505,10 @@ Eles funcionam no jogo solo, nas salas comuns e nas salas com **Servidor autorit
 
 **Também valem para o seu companheiro:** +1 SP/AP, Sem dano, Mana infinita, Recarga rápida e XP x3. Para dar pontos a ele, abra a ficha do companheiro e use o botão **+1**.
 
+### 🔖 Marca de MODS
+
+Ligar qualquer MOD, menos o **Teleporte**, marca o personagem **para sempre**. O jogo avisa antes do primeiro. Na Arena PvP, na Copa 5×5 e no chefe e horda da Guerra, o marcado luta **igualado ao personagem puro mais forte da luta**, e ele não entra na Corrida nem no Speedrun. Ele aparece com **⚙ MODS** no pódio e na lista Online.
+
 ## ⚒️ Melhorar itens até +10
 
 Abra o perfil, toque em um item equipado e depois em **MELHORAR**. O jogo mostra o custo antes de confirmar e, se faltar material, diz onde conseguir.
@@ -613,7 +629,7 @@ Tudo que o mod adicionou aparece em **português, inglês, espanhol ou russo**, 
 
 **Perco meu progresso ao voltar para o jogo solo?** Não. O multiplayer usa o mesmo personagem e o mesmo save do jogo solo. Só lembre de salvar antes de sair.
 
-**Atualizar apaga meus saves?** Não. Quem tem qualquer versão da 3.0 à 4.0 instala a 4.1 por cima. Quem vem da 1.0 ou 2.0 instala como um app novo, ao lado do antigo.
+**Atualizar apaga meus saves?** Não. Quem tem qualquer versão da 3.0 à 4.1 instala a 4.2 por cima. Quem vem da 1.0 ou 2.0 instala como um app novo, ao lado do antigo.
 
 **Meu celular é de 32 bits. Funciona?** A partir da 4.0, o jogo também instala em celulares 32 bits (armeabi-v7a).
 

@@ -17,6 +17,8 @@
 
 **⚔️ Nuevo en la 4.0:** [Guerra de Facciones](#%EF%B8%8F-guerra-de-facciones) · [Facción](#-elegir-la-facción) · [Sellos](#-sellos-de-guerra-y-calendario) · [Tienda](#-tienda-de-la-guerra) · [Técnicas](#-técnicas) · [Copa](#-copa-de-facciones) · [Eventos](#-eventos) · [Títulos](#-títulos) · [Ranking y En línea](#-ranking-y-en-línea) · [Alas](#-alas-al-subir-de-nivel) · [Notificaciones del móvil](#-notificaciones-del-móvil) · [Idiomas](#-idiomas)
 
+**🆕 Nuevo en la 4.2:** [Marca de MODS](#-marca-de-mods) · [Carrera y Speedrun](#-carrera-al-nivel-máximo-y-speedrun) · [Discord](https://discord.gg/qwRy8R7dy) en el menú del juego
+
 | 🌐 Multijugador | 🧩 MODS y mejoras |
 |---|---|
 | [Primer acceso](#-primer-acceso) | [Menú MODS](#-menú-mods) |
@@ -165,6 +167,7 @@ Cada título tiene **un solo dueño**, hasta que el próximo evento corone a otr
 | **Campeón del Torneo** | Quien gana el Torneo del sábado |
 | **Señor de la Guerra** | Quien más rivales derribó en la Copa por la facción campeona |
 | **Cazador de Jefes** | Quien más puntuó contra el último Jefe del día |
+| **Relámpago** | Quien terminó el juego más rápido en Speedrun, hasta que alguien supere el tiempo |
 
 ## 📊 Ranking y En línea
 
@@ -172,6 +175,15 @@ Cada título tiene **un solo dueño**, hasta que el próximo evento corone a otr
 - **En línea:** cuántos jugadores hay conectados ahora, por facción, clase, nivel y país. Se actualiza solo cada 20 segundos.
 
 <p align="center"><img src="img/ranking-es.jpg" width="410" alt="Ranking de facciones"> <img src="img/online-es.jpg" width="410" alt="Jugadores en línea"></p>
+
+## 🏁 Carrera al nivel máximo y Speedrun
+
+Dos pestañas nuevas en la Guerra, desde la 4.2. Solo entran personajes **puros**, que nunca usaron MODS.
+
+- **Carrera:** quién llega más rápido a cada nivel (10, 20, 30…), contando el tiempo de juego del personaje, y los puros de nivel más alto. Tus personajes entran solos cuando juegas con la cuenta conectada.
+- **Speedrun:** en **Nuevo Juego**, justo después de la introducción, el juego ofrece el **Modo Speedrun**: correr contra el reloj hasta cualquiera de los 3 finales, en Normal, Difícil o Ironman. El tiempo es el total jugado (las muertes y recargas cuentan) y aparece en la ventana **MODS**.
+- En la run solo vale el juego original: sin MODS, Teletransporte, cofre desde cualquier lugar, Técnicas y entregas de la Guerra, objetos con gemas, botín extra del mod ni salas multijugador. Bajar la dificultad o abrir el personaje en una sala termina la run, con un aviso en pantalla.
+- El más rápido gana el título **Relámpago**.
 
 ## 🌟 Alas al subir de nivel
 
@@ -495,6 +507,10 @@ Funcionan en el juego en solitario, en las salas normales y en las salas con **S
 
 **También valen para tu compañero:** +1 SP/AP, Sin daño, Maná infinito, Recarga rápida y XP x3. Para darle puntos, abre la ficha del compañero y usa el botón **+1**.
 
+### 🔖 Marca de MODS
+
+Activar cualquier MOD, menos el **Teletransporte**, marca al personaje **para siempre**. El juego avisa antes del primero. En la Arena PvP, la Copa 5×5 y el jefe y la horda de la Guerra, el marcado lucha **igualado al personaje puro más fuerte de la pelea**, y no entra en la Carrera ni en el Speedrun. Aparece con **⚙ MODS** en el podio y en la lista En línea.
+
 ## ⚒️ Mejorar objetos hasta +10
 
 Abre el perfil, toca un objeto equipado y después **MEJORAR**. El juego muestra el costo antes de confirmar y, si faltan materiales, dice dónde conseguirlos.
@@ -615,7 +631,7 @@ Todo lo que añade el mod aparece en **español, portugués, inglés o ruso**, s
 
 **¿Pierdo mi progreso al volver al juego en solitario?** No. El multijugador usa el mismo personaje y la misma partida que el juego en solitario. Solo recuerda guardar antes de salir.
 
-**¿Actualizar borra mis partidas?** No. Si tienes cualquier versión de la 3.0 a la 4.0, la 4.1 se instala encima. Si vienes de la 1.0 o la 2.0, se instala como una aplicación nueva, junto a la anterior.
+**¿Actualizar borra mis partidas?** No. Si tienes cualquier versión de la 3.0 a la 4.1, la 4.2 se instala encima. Si vienes de la 1.0 o la 2.0, se instala como una aplicación nueva, junto a la anterior.
 
 **Mi teléfono es de 32 bits. ¿Funciona?** Desde la 4.0, el juego también se instala en teléfonos de 32 bits (armeabi-v7a).
 

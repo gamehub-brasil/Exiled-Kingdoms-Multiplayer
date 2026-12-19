@@ -17,6 +17,8 @@
 
 **⚔️ New in 4.0:** [Faction War](#%EF%B8%8F-faction-war) · [Faction](#-choose-your-faction) · [Seals](#-war-seals-and-calendar) · [Shop](#-war-shop) · [Techniques](#-techniques) · [Cup](#-faction-cup) · [Events](#-events) · [Titles](#-titles) · [Ranking and Online](#-ranking-and-online) · [Wings](#-wings-on-level-up) · [Phone notifications](#-phone-notifications) · [Languages](#-languages)
 
+**🆕 New in 4.2:** [MODS mark](#-mods-mark) · [Race and Speedrun](#-race-to-max-level-and-speedrun) · [Discord](https://discord.gg/qwRy8R7dy) in the game menu
+
 | 🌐 Multiplayer | 🧩 MODS and upgrades |
 |---|---|
 | [First access](#-first-access) | [MODS menu](#-mods-menu) |
@@ -165,6 +167,7 @@ Each title has **a single owner** until the next event crowns someone else. It s
 | **Tournament Champion** | The winner of the Saturday Tournament |
 | **Warlord** | Whoever knocked out the most rivals in the Cup for the champion faction |
 | **Boss Slayer** | The top scorer against the last Boss of the day |
+| **Lightning** | Whoever finished the game fastest in Speedrun, until someone beats the time |
 
 ## 📊 Ranking and Online
 
@@ -172,6 +175,15 @@ Each title has **a single owner** until the next event crowns someone else. It s
 - **Online:** how many players are online right now, by faction, class, level and country. It refreshes by itself every 20 seconds.
 
 <p align="center"><img src="img/ranking-en.jpg" width="410" alt="Faction ranking"> <img src="img/online-en.jpg" width="410" alt="Players online"></p>
+
+## 🏁 Race to max level and Speedrun
+
+Two new War tabs, since 4.2. Only **pure** characters, that never used MODS, take part.
+
+- **Race:** who reaches each level fastest (10, 20, 30…), counting the character's play time, plus the highest-level pure characters. Your characters join by themselves when you play signed in.
+- **Speedrun:** in **New Game**, right after the opening, the game offers **Speedrun Mode**: race the clock to any of the 3 endings, on Normal, Hard or Ironman. Time is the total played (deaths and reloads count) and shows in the **MODS** window.
+- A run allows only the original game: no MODS, Teleport, vault from anywhere, War techniques and deliveries, gem items, the mod's extra loot or multiplayer rooms. Lowering the difficulty or opening the character in a room ends the run, with a notice on screen.
+- The fastest gets the **Lightning** title.
 
 ## 🌟 Wings on level up
 
@@ -495,6 +507,10 @@ They work in solo play, in normal rooms and in **Authoritative server** rooms.
 
 **They also work for your companion:** +1 SP/AP, No damage, Infinite mana, Fast cooldown and XP x3. To give your companion points, open their sheet and use the **+1** button.
 
+### 🔖 MODS mark
+
+Turning on any MOD except **Teleport** marks the character **forever**. The game warns you before the first one. In the PvP Arena, the 5×5 Cup and the War's boss and horde, a marked character fights **scaled to the strongest pure character in the fight**, and it does not enter the Race or Speedrun. It shows **⚙ MODS** on the podium and in the Online list.
+
 ## ⚒️ Upgrade items up to +10
 
 Open your profile, tap an equipped item and then **UPGRADE**. The game shows the cost first and, if you are missing materials, tells you where to get them.
@@ -615,7 +631,7 @@ Everything the mod adds appears in **English, Portuguese, Spanish or Russian**, 
 
 **Do I lose progress when I go back to single player?** No. Multiplayer uses the same character and the same save as the solo game. Just remember to save before leaving.
 
-**Does updating delete my saves?** No. If you have any version from 3.0 to 4.0, 4.1 installs over it. If you come from 1.0 or 2.0, it installs as a new app next to the old one.
+**Does updating delete my saves?** No. If you have any version from 3.0 to 4.1, 4.2 installs over it. If you come from 1.0 or 2.0, it installs as a new app next to the old one.
 
 **My phone is 32-bit. Does it work?** From 4.0 on, the game also installs on 32-bit phones (armeabi-v7a).
 
