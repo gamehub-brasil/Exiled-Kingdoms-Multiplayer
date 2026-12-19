@@ -120,7 +120,7 @@ Everything starts **off**. Turn on only what you want, for each character.
 
 **Can I keep the original game installed?** Yes. The mod is a separate app.
 
-**Does updating erase my saves?** No. 4.3 installs over any version from 3.0 to 4.2 and keeps everything. Just do not uninstall the game: that deletes your saved games.
+**Does updating erase my saves?** No. 4.4 installs over any version from 3.0 to 4.3 and keeps everything. Just do not uninstall the game: that deletes your saved games.
 
 **Does it work on 32-bit phones?** Yes, from 4.0 on.
 

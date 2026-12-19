@@ -170,7 +170,7 @@ Cada título tem **um dono só**, até o próximo evento coroar outro. Ele apare
 ## 📊 Ranking e Online
 
 - **Ranking:** os pontos da semana de cada facção (cada uma soma os seus 20 melhores jogadores), a colocação na Copa e o pódio do Torneio. O seu herói aparece **de frente**, com o equipamento dele.
-- **Online:** quantos jogadores estão online agora, por facção, classe, nível e país. Atualiza sozinho a cada 20 segundos.
+- **Online:** quantos jogadores estão online agora, por facção, classe, nível e país. Atualiza sozinho a cada 5 segundos. Toque num jogador para ver o perfil dele.
 
 <p align="center"><img src="img/ranking-pt.jpg" width="410" alt="Ranking das facções"> <img src="img/online-pt.jpg" width="410" alt="Jogadores online"></p>
 
@@ -507,7 +507,7 @@ Eles funcionam no jogo solo, nas salas comuns e nas salas com **Servidor autorit
 
 ### 🔖 Marca de MODS
 
-Ligar qualquer MOD, menos o **Teleporte**, marca o personagem **para sempre**. O jogo avisa antes do primeiro. Na Arena PvP, na Copa 5×5 e no chefe e horda da Guerra, o marcado luta **igualado ao personagem puro mais forte da luta**, e ele não entra na Corrida nem no Speedrun. Ele aparece com **⚙ MODS** no pódio e na lista Online.
+Ligar qualquer MOD (o **Teleporte** também) marca o jogo **para sempre**. Desde a 4.4, o **Novo Jogo** pergunta se você quer usar MODS: respondendo **não**, o botão MODS nem aparece. Jogo com MODS fica **fora de tudo da Guerra**: facção, eventos, caçadas, Arena da Guerra, Copa, rankings, Corrida e Speedrun. Dá para jogar e criar salas com os amigos, mas nada conta. Saves antigos que já usaram MODS recebem um aviso. Ele aparece com **⚙ MODS** na lista Online.
 
 ## ⚒️ Melhorar itens até +10
 
@@ -629,7 +629,7 @@ Tudo que o mod adicionou aparece em **português, inglês, espanhol ou russo**, 
 
 **Perco meu progresso ao voltar para o jogo solo?** Não. O multiplayer usa o mesmo personagem e o mesmo save do jogo solo. Só lembre de salvar antes de sair.
 
-**Atualizar apaga meus saves?** Não. Quem tem qualquer versão da 3.0 à 4.2 instala a 4.3 por cima. Quem vem da 1.0 ou 2.0 instala como um app novo, ao lado do antigo.
+**Atualizar apaga meus saves?** Não. Quem tem qualquer versão da 3.0 à 4.3 instala a 4.4 por cima. Quem vem da 1.0 ou 2.0 instala como um app novo, ao lado do antigo.
 
 **Meu celular é de 32 bits. Funciona?** A partir da 4.0, o jogo também instala em celulares 32 bits (armeabi-v7a).
 

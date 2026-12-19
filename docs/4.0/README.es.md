@@ -172,7 +172,7 @@ Cada título tiene **un solo dueño**, hasta que el próximo evento corone a otr
 ## 📊 Ranking y En línea
 
 - **Ranking:** los puntos de la semana de cada facción (cada una suma sus 20 mejores jugadores), el puesto en la Copa y el podio del Torneo. Tu héroe ahora aparece **de frente**, con su equipo.
-- **En línea:** cuántos jugadores hay conectados ahora, por facción, clase, nivel y país. Se actualiza solo cada 20 segundos.
+- **En línea:** cuántos jugadores hay conectados ahora, por facción, clase, nivel y país. Se actualiza solo cada 5 segundos. Toca a un jugador para ver su perfil.
 
 <p align="center"><img src="img/ranking-es.jpg" width="410" alt="Ranking de facciones"> <img src="img/online-es.jpg" width="410" alt="Jugadores en línea"></p>
 
@@ -509,7 +509,7 @@ Funcionan en el juego en solitario, en las salas normales y en las salas con **S
 
 ### 🔖 Marca de MODS
 
-Activar cualquier MOD, menos el **Teletransporte**, marca al personaje **para siempre**. El juego avisa antes del primero. En la Arena PvP, la Copa 5×5 y el jefe y la horda de la Guerra, el marcado lucha **igualado al personaje puro más fuerte de la pelea**, y no entra en la Carrera ni en el Speedrun. Aparece con **⚙ MODS** en el podio y en la lista En línea.
+Activar cualquier MOD (también el **Teletransporte**) marca la partida **para siempre**. Desde la 4.4, **Nueva partida** pregunta si quieres MODS: si respondes **no**, el botón MODS ni aparece. Una partida con MODS queda **fuera de todo en la Guerra**: facción, eventos, cacerías, Arena de la Guerra, Copa, rankings, Carrera y Speedrun. Puedes seguir jugando y creando salas con amigos, pero nada cuenta. Las partidas antiguas que ya usaron MODS reciben un aviso. Aparece con **⚙ MODS** en la lista En línea.
 
 ## ⚒️ Mejorar objetos hasta +10
 
@@ -631,7 +631,7 @@ Todo lo que añade el mod aparece en **español, portugués, inglés o ruso**, s
 
 **¿Pierdo mi progreso al volver al juego en solitario?** No. El multijugador usa el mismo personaje y la misma partida que el juego en solitario. Solo recuerda guardar antes de salir.
 
-**¿Actualizar borra mis partidas?** No. Si tienes cualquier versión de la 3.0 a la 4.2, la 4.3 se instala encima. Si vienes de la 1.0 o la 2.0, se instala como una aplicación nueva, junto a la anterior.
+**¿Actualizar borra mis partidas?** No. Si tienes cualquier versión de la 3.0 a la 4.3, la 4.4 se instala encima. Si vienes de la 1.0 o la 2.0, se instala como una aplicación nueva, junto a la anterior.
 
 **Mi teléfono es de 32 bits. ¿Funciona?** Desde la 4.0, el juego también se instala en teléfonos de 32 bits (armeabi-v7a).
 

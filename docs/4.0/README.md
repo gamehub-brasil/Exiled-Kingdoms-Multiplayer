@@ -172,7 +172,7 @@ Each title has **a single owner** until the next event crowns someone else. It s
 ## 📊 Ranking and Online
 
 - **Ranking:** each faction's points for the week (each one adds up its 20 best players), the Cup placement and the Tournament podium. Your hero now faces **forward**, with their own gear.
-- **Online:** how many players are online right now, by faction, class, level and country. It refreshes by itself every 20 seconds.
+- **Online:** how many players are online right now, by faction, class, level and country. It refreshes by itself every 5 seconds. Tap a player to see their profile.
 
 <p align="center"><img src="img/ranking-en.jpg" width="410" alt="Faction ranking"> <img src="img/online-en.jpg" width="410" alt="Players online"></p>
 
@@ -509,7 +509,7 @@ They work in solo play, in normal rooms and in **Authoritative server** rooms.
 
 ### 🔖 MODS mark
 
-Turning on any MOD except **Teleport** marks the character **forever**. The game warns you before the first one. In the PvP Arena, the 5×5 Cup and the War's boss and horde, a marked character fights **scaled to the strongest pure character in the fight**, and it does not enter the Race or Speedrun. It shows **⚙ MODS** on the podium and in the Online list.
+Turning on any MOD (**Teleport** too) marks the game **forever**. Since 4.4, **New Game** asks whether you want MODS: answer **no** and the MODS button does not even show. A game with MODS stays **out of everything in the War**: faction, events, hunts, War Arena, Cup, rankings, Race and Speedrun. You can keep playing and making rooms with friends, but nothing counts. Old saves that already used MODS get a notice. It shows **⚙ MODS** in the Online list.
 
 ## ⚒️ Upgrade items up to +10
 
@@ -631,7 +631,7 @@ Everything the mod adds appears in **English, Portuguese, Spanish or Russian**, 
 
 **Do I lose progress when I go back to single player?** No. Multiplayer uses the same character and the same save as the solo game. Just remember to save before leaving.
 
-**Does updating delete my saves?** No. If you have any version from 3.0 to 4.2, 4.3 installs over it. If you come from 1.0 or 2.0, it installs as a new app next to the old one.
+**Does updating delete my saves?** No. If you have any version from 3.0 to 4.3, 4.4 installs over it. If you come from 1.0 or 2.0, it installs as a new app next to the old one.
 
 **My phone is 32-bit. Does it work?** From 4.0 on, the game also installs on 32-bit phones (armeabi-v7a).
 
