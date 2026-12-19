@@ -631,7 +631,7 @@ Everything the mod adds appears in **English, Portuguese, Spanish or Russian**, 
 
 **Do I lose progress when I go back to single player?** No. Multiplayer uses the same character and the same save as the solo game. Just remember to save before leaving.
 
-**Does updating delete my saves?** No. If you have any version from 3.0 to 4.1, 4.2 installs over it. If you come from 1.0 or 2.0, it installs as a new app next to the old one.
+**Does updating delete my saves?** No. If you have any version from 3.0 to 4.2, 4.3 installs over it. If you come from 1.0 or 2.0, it installs as a new app next to the old one.
 
 **My phone is 32-bit. Does it work?** From 4.0 on, the game also installs on 32-bit phones (armeabi-v7a).
 
