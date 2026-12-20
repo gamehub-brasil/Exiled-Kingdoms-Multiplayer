@@ -448,7 +448,7 @@ Para escolher o que recebe, abra **Meu perfil**, toque em **⋯** e depois em **
 1. Toque em **ITENS**.
 2. Escolha de onde sai o item: **Mochila**, **Equipado**, os **4 cofres**, a **Bolsa de Contenção** ou os baús.
 3. Ajuste a quantidade e toque em **Largar**. O item cai no chão como um saco de loot.
-4. Quem estiver perto abre **No chão** e toca em **Pegar**.
+4. Quem estiver perto abre **No chão** e toca em **Pegar**. Desde a 4.7, também basta passar por cima do saco.
 
 <div align="center"><img src="../3.1/itens.gif" width="760" alt="Largando e pegando itens"></div>
 
@@ -556,6 +556,10 @@ No menu de pausa, use **Aumentar dificuldade** ou **Diminuir dificuldade**. Numa
 
 <div align="center"><img src="../3.1/dificuldade.gif" width="760" alt="Mudando a dificuldade"></div>
 
+## 🎨 Aparência do jogo
+
+Desde a 4.7, em **Opções → Aparência** você escolhe entre **Clássico** (o visual original), **Vidro** (botões translúcidos e efeitos de luz), **Livro** (couro, ouro e pergaminho), **Gelo** (geada e estilhaços), **Forja** (ferro e brasas) e **Arcano** (estrelas e runas). A troca vale na hora e também muda a ficha do personagem, as conversas, as barras de vida e as telas do Multiplayer.
+
 ## 📰 Novidades e vídeos dentro do jogo
 
 O botão **Novidades e vídeos** do menu mostra o que mudou em cada versão, os vídeos dos nossos canais e os dos **canais parceiros**. Quando sai um vídeo novo, o botão mostra um número e o vídeo ganha a marca **NOVO**.
@@ -630,7 +634,7 @@ Tudo que o mod adicionou aparece em **português, inglês, espanhol ou russo**, 
 
 **Perco meu progresso ao voltar para o jogo solo?** Não. O multiplayer usa o mesmo personagem e o mesmo save do jogo solo. Só lembre de salvar antes de sair.
 
-**Atualizar apaga meus saves?** Não. Quem tem qualquer versão da 3.0 à 4.5 instala a 4.6 por cima. Quem vem da 1.0 ou 2.0 instala como um app novo, ao lado do antigo.
+**Atualizar apaga meus saves?** Não. Quem tem qualquer versão da 3.0 à 4.6 instala a 4.7 por cima. Quem vem da 1.0 ou 2.0 instala como um app novo, ao lado do antigo.
 
 **Meu celular é de 32 bits. Funciona?** A partir da 4.0, o jogo também instala em celulares 32 bits (armeabi-v7a).
 

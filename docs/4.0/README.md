@@ -450,7 +450,7 @@ To choose what you get, open **My profile**, tap **⋯** and then **Phone notifi
 1. Tap **ITEMS**.
 2. Choose where the item comes from: **Backpack**, **Equipped**, the **4 vaults**, the **Bag of Holding** or your chests.
 3. Set the amount and tap **Drop**. The item falls to the ground as a loot bag.
-4. Anyone nearby opens **On the ground** and taps **Take**.
+4. Anyone nearby opens **On the ground** and taps **Take**. Since 4.7, walking over the bag is enough too.
 
 <div align="center"><img src="../3.1/itens.gif" width="760" alt="Dropping and picking up items"></div>
 
@@ -558,6 +558,10 @@ On the pause menu, use **Raise Difficulty** or **Lower Difficulty**. In a room o
 
 <div align="center"><img src="../3.1/dificuldade.gif" width="760" alt="Changing the difficulty"></div>
 
+## 🎨 How the game looks
+
+Since 4.7, **Options → Appearance** lets you choose **Classic** (the original look), **Glass** (translucent buttons and light effects), **Book** (leather, gold and parchment), **Ice** (frost and shards), **Forge** (iron and embers) or **Arcane** (stars and runes). The change is instant and also covers the character sheet, the dialogues, the health bars and the Multiplayer screens.
+
 ## 📰 News and videos inside the game
 
 The **News and videos** button on the menu shows what changed in each version, our channels' videos and those of our **partner channels**. When a new video is out, the button shows a number and the video gets a **NEW** tag.
@@ -632,7 +636,7 @@ Everything the mod adds appears in **English, Portuguese, Spanish or Russian**, 
 
 **Do I lose progress when I go back to single player?** No. Multiplayer uses the same character and the same save as the solo game. Just remember to save before leaving.
 
-**Does updating delete my saves?** No. If you have any version from 3.0 to 4.5, 4.6 installs over it. If you come from 1.0 or 2.0, it installs as a new app next to the old one.
+**Does updating delete my saves?** No. If you have any version from 3.0 to 4.6, 4.7 installs over it. If you come from 1.0 or 2.0, it installs as a new app next to the old one.
 
 **My phone is 32-bit. Does it work?** From 4.0 on, the game also installs on 32-bit phones (armeabi-v7a).
 

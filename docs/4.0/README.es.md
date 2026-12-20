@@ -450,7 +450,7 @@ Para elegir qué recibes, abre **Mi perfil**, toca **⋯** y después **Notifica
 1. Toca **OBJETOS**.
 2. Elige de dónde sale el objeto: **Mochila**, **Equipado**, los **4 cofres**, la **Bolsa de Contención** o los arcones.
 3. Ajusta la cantidad y toca **Soltar**. El objeto cae al suelo como una bolsa de botín.
-4. Quien esté cerca abre **En el suelo** y toca **Coger**.
+4. Quien esté cerca abre **En el suelo** y toca **Coger**. Desde la 4.7, también basta con pasar por encima de la bolsa.
 
 <div align="center"><img src="../3.1/itens.gif" width="760" alt="Soltando y cogiendo objetos"></div>
 
@@ -558,6 +558,10 @@ En el menú de pausa, usa **Subir dificultad** o **Bajar dificultad**. En una sa
 
 <div align="center"><img src="../3.1/dificuldade.gif" width="760" alt="Cambiando la dificultad"></div>
 
+## 🎨 Apariencia del juego
+
+Desde la 4.7, en **Opciones → Apariencia** eliges entre **Clásico** (el aspecto original), **Cristal** (botones translúcidos y efectos de luz), **Libro** (cuero, oro y pergamino), **Hielo** (escarcha y fragmentos), **Forja** (hierro y brasas) y **Arcano** (estrellas y runas). El cambio es inmediato y también afecta a la ficha del personaje, las conversaciones, las barras de vida y las pantallas del Multijugador.
+
 ## 📰 Novedades y vídeos dentro del juego
 
 El botón **Novedades y vídeos** del menú muestra qué cambió en cada versión, los vídeos de nuestros canales y los de los **canales asociados**. Cuando sale un vídeo nuevo, el botón muestra un número y el vídeo lleva la marca **NUEVO**.
@@ -632,7 +636,7 @@ Todo lo que añade el mod aparece en **español, portugués, inglés o ruso**, s
 
 **¿Pierdo mi progreso al volver al juego en solitario?** No. El multijugador usa el mismo personaje y la misma partida que el juego en solitario. Solo recuerda guardar antes de salir.
 
-**¿Actualizar borra mis partidas?** No. Si tienes cualquier versión de la 3.0 a la 4.5, la 4.6 se instala encima. Si vienes de la 1.0 o la 2.0, se instala como una aplicación nueva, junto a la anterior.
+**¿Actualizar borra mis partidas?** No. Si tienes cualquier versión de la 3.0 a la 4.6, la 4.7 se instala encima. Si vienes de la 1.0 o la 2.0, se instala como una aplicación nueva, junto a la anterior.
 
 **Mi teléfono es de 32 bits. ¿Funciona?** Desde la 4.0, el juego también se instala en teléfonos de 32 bits (armeabi-v7a).
 
