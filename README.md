@@ -13,7 +13,7 @@
 
 <img src="docs/3.4/img/menu-en.jpg" width="860" alt="Exiled Kingdoms Multiplayer main menu">
 
-### [⬇️ Download the latest version](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/latest) · [📖 Full guide with pictures](docs/4.0/README.md) · [🎬 Video](https://youtu.be/PCzhqr3X9IE)
+### [⬇️ Download the latest version](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/latest) · [📖 Full guide with pictures](docs/4.0/README.md) · [🎬 Video](https://youtu.be/znrrlEQ7PP8)
 
 *Most pictures show the game in Portuguese. Everything also appears in English, Spanish and Russian.*
 
@@ -59,6 +59,8 @@ A new game starts with an animated intro, and each of the 3 endings has its own 
 <div align="center"><img src="docs/3.2/img/abertura.jpg" width="760" alt="Scene from the animated intro"></div>
 
 ▶️ [Watch the intro and the new features on YouTube](https://youtu.be/PCzhqr3X9IE) (narrated in Portuguese)
+
+▶️ [Watch the six looks of 4.7 on YouTube](https://youtu.be/znrrlEQ7PP8)
 
 ### 🎙️ Proximity voice
 Tap the **microphone**, to the right of **MP**, and talk to your room. Nearby voices are loud and distant ones are quieter. It starts off and nothing is recorded.

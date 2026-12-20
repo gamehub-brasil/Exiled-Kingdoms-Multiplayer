@@ -13,7 +13,7 @@
 
 <img src="docs/3.4/img/menu-pt.jpg" width="860" alt="Menu principal do Exiled Kingdoms Multiplayer">
 
-### [⬇️ Baixar a versão mais nova](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/latest) · [📖 Guia completo com imagens](docs/4.0/README.pt-BR.md) · [🎬 Vídeo](https://youtu.be/PCzhqr3X9IE)
+### [⬇️ Baixar a versão mais nova](https://github.com/gamehub-brasil/Exiled-Kingdoms-Multiplayer/releases/latest) · [📖 Guia completo com imagens](docs/4.0/README.pt-BR.md) · [🎬 Vídeo](https://youtu.be/znrrlEQ7PP8)
 
 </div>
 
@@ -57,6 +57,8 @@ Um jogo novo começa com uma abertura animada, e cada um dos 3 finais tem o seu 
 <div align="center"><img src="docs/3.2/img/abertura.jpg" width="760" alt="Cena da abertura animada"></div>
 
 ▶️ [Ver a abertura e as novidades no YouTube](https://youtu.be/PCzhqr3X9IE)
+
+▶️ [Ver os seis visuais da 4.7 no YouTube](https://youtu.be/znrrlEQ7PP8)
 
 ### 🎙️ Voz por proximidade
 Toque no **microfone**, à direita de **MP**, e fale com a sala. De perto a voz chega alta; de longe, mais baixa. Começa desligado e nada é gravado.

@@ -562,6 +562,8 @@ On the pause menu, use **Raise Difficulty** or **Lower Difficulty**. In a room o
 
 Since 4.7, **Options → Appearance** lets you choose **Classic** (the original look), **Glass** (translucent buttons and light effects), **Book** (leather, gold and parchment), **Ice** (frost and shards), **Forge** (iron and embers) or **Arcane** (stars and runes). The change is instant and also covers the character sheet, the dialogues, the health bars and the Multiplayer screens.
 
+▶️ [Watch the six looks of 4.7 on YouTube](https://youtu.be/znrrlEQ7PP8)
+
 ## 📰 News and videos inside the game
 
 The **News and videos** button on the menu shows what changed in each version, our channels' videos and those of our **partner channels**. When a new video is out, the button shows a number and the video gets a **NEW** tag.

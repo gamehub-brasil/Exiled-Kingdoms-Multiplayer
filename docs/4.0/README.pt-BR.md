@@ -560,6 +560,8 @@ No menu de pausa, use **Aumentar dificuldade** ou **Diminuir dificuldade**. Numa
 
 Desde a 4.7, em **Opções → Aparência** você escolhe entre **Clássico** (o visual original), **Vidro** (botões translúcidos e efeitos de luz), **Livro** (couro, ouro e pergaminho), **Gelo** (geada e estilhaços), **Forja** (ferro e brasas) e **Arcano** (estrelas e runas). A troca vale na hora e também muda a ficha do personagem, as conversas, as barras de vida e as telas do Multiplayer.
 
+▶️ [Ver os seis visuais da 4.7 no YouTube](https://youtu.be/znrrlEQ7PP8)
+
 ## 📰 Novidades e vídeos dentro do jogo
 
 O botão **Novidades e vídeos** do menu mostra o que mudou em cada versão, os vídeos dos nossos canais e os dos **canais parceiros**. Quando sai um vídeo novo, o botão mostra um número e o vídeo ganha a marca **NOVO**.

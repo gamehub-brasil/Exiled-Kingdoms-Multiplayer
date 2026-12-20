@@ -562,6 +562,8 @@ En el menú de pausa, usa **Subir dificultad** o **Bajar dificultad**. En una sa
 
 Desde la 4.7, en **Opciones → Apariencia** eliges entre **Clásico** (el aspecto original), **Cristal** (botones translúcidos y efectos de luz), **Libro** (cuero, oro y pergamino), **Hielo** (escarcha y fragmentos), **Forja** (hierro y brasas) y **Arcano** (estrellas y runas). El cambio es inmediato y también afecta a la ficha del personaje, las conversaciones, las barras de vida y las pantallas del Multijugador.
 
+▶️ [Ver los seis aspectos de la 4.7 en YouTube](https://youtu.be/znrrlEQ7PP8)
+
 ## 📰 Novedades y vídeos dentro del juego
 
 El botón **Novedades y vídeos** del menú muestra qué cambió en cada versión, los vídeos de nuestros canales y los de los **canales asociados**. Cuando sale un vídeo nuevo, el botón muestra un número y el vídeo lleva la marca **NUEVO**.
