@@ -406,7 +406,7 @@ Cada um escreve no seu idioma e todo mundo se entende. O jogo reconhece o idioma
 
 <div align="center"><img src="../3.1/img/amigos-pedido.jpg" width="720" alt="Pedido de amizade"></div>
 
-O perfil mostra a ficha, o diário, as habilidades, a reputação e os equipamentos que o jogador publicou. Para mostrar os seus, abra **Meu perfil**, escolha o personagem e toque em **Publicar ficha**. **Retirar ficha** esconde de novo.
+O perfil mostra a ficha, o diário, as habilidades, a reputação e os equipamentos que o jogador publicou. Para mostrar os seus, abra **Meu perfil**, escolha o personagem e toque em **Publicar ficha**. **Retirar ficha** esconde de novo. Desde a 4.5, o perfil também mostra a versão do jogo que o jogador usa.
 
 ## 🖼️ Foto de perfil
 
@@ -629,7 +629,7 @@ Tudo que o mod adicionou aparece em **português, inglês, espanhol ou russo**, 
 
 **Perco meu progresso ao voltar para o jogo solo?** Não. O multiplayer usa o mesmo personagem e o mesmo save do jogo solo. Só lembre de salvar antes de sair.
 
-**Atualizar apaga meus saves?** Não. Quem tem qualquer versão da 3.0 à 4.3 instala a 4.4 por cima. Quem vem da 1.0 ou 2.0 instala como um app novo, ao lado do antigo.
+**Atualizar apaga meus saves?** Não. Quem tem qualquer versão da 3.0 à 4.4 instala a 4.5 por cima. Quem vem da 1.0 ou 2.0 instala como um app novo, ao lado do antigo.
 
 **Meu celular é de 32 bits. Funciona?** A partir da 4.0, o jogo também instala em celulares 32 bits (armeabi-v7a).
 

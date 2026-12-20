@@ -408,7 +408,7 @@ Cada uno escribe en su idioma y todos se entienden. El juego reconoce el idioma 
 
 <div align="center"><img src="../3.1/img/amigos-pedido.jpg" width="720" alt="Solicitud de amistad"></div>
 
-El perfil muestra la ficha, el diario, las habilidades, la reputación y el equipo que el jugador publicó. Para mostrar los tuyos, abre **Mi perfil**, elige el personaje y toca **Publicar ficha**. **Retirar ficha** la oculta de nuevo.
+El perfil muestra la ficha, el diario, las habilidades, la reputación y el equipo que el jugador publicó. Para mostrar los tuyos, abre **Mi perfil**, elige el personaje y toca **Publicar ficha**. **Retirar ficha** la oculta de nuevo. Desde la 4.5, el perfil también muestra la versión del juego que usa el jugador.
 
 ## 🖼️ Foto de perfil
 
@@ -631,7 +631,7 @@ Todo lo que añade el mod aparece en **español, portugués, inglés o ruso**, s
 
 **¿Pierdo mi progreso al volver al juego en solitario?** No. El multijugador usa el mismo personaje y la misma partida que el juego en solitario. Solo recuerda guardar antes de salir.
 
-**¿Actualizar borra mis partidas?** No. Si tienes cualquier versión de la 3.0 a la 4.3, la 4.4 se instala encima. Si vienes de la 1.0 o la 2.0, se instala como una aplicación nueva, junto a la anterior.
+**¿Actualizar borra mis partidas?** No. Si tienes cualquier versión de la 3.0 a la 4.4, la 4.5 se instala encima. Si vienes de la 1.0 o la 2.0, se instala como una aplicación nueva, junto a la anterior.
 
 **Mi teléfono es de 32 bits. ¿Funciona?** Desde la 4.0, el juego también se instala en teléfonos de 32 bits (armeabi-v7a).
 
