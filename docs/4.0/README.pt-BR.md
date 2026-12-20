@@ -156,7 +156,7 @@ A aba **Eventos** mostra a agenda no horário do seu celular. Cada evento fica a
 
 ## 🏅 Títulos
 
-Cada título tem **um dono só**, até o próximo evento coroar outro. Ele aparece em todos os chats, no perfil e acima do nome no jogo.
+Cada título tem **um dono só**, até o próximo evento coroar outro. Ele aparece em todos os chats, no perfil e acima do nome no jogo. Desde a 4.6, no chat ele aparece animado, como na tela da Guerra.
 
 <div align="center"><img src="img/titulos-pt.jpg" width="820" alt="Títulos da guerra"></div>
 
@@ -166,10 +166,11 @@ Cada título tem **um dono só**, até o próximo evento coroar outro. Ele apare
 | **Senhor da Guerra** | Quem mais derrubou rivais na Copa pela facção campeã |
 | **Matador de Chefes** | Quem mais pontuou no último Chefe do dia |
 | **Relâmpago** | Quem terminou o jogo mais rápido no Speedrun, até alguém bater o tempo |
+| **Campeão da Copa** | Desde a 4.6: todos da facção campeã da Copa, até a próxima campeã. Quem entra na facção depois da vitória não leva |
 
 ## 📊 Ranking e Online
 
-- **Ranking:** os pontos da semana de cada facção (cada uma soma os seus 20 melhores jogadores), a colocação na Copa e o pódio do Torneio. O seu herói aparece **de frente**, com o equipamento dele.
+- **Ranking:** os pontos da semana de cada facção (cada uma soma os seus 20 melhores jogadores), a colocação na Copa e o pódio do Torneio. O seu herói aparece **de frente**, com o equipamento dele. Desde a 4.6, toque numa facção para ver os membros, quem conta, de onde vêm os pontos e os jogos da Copa, ou toque num jogador para ver os pontos da semana, de onde vieram e o botão **Ver perfil**.
 - **Online:** quantos jogadores estão online agora, por facção, classe, nível e país. Atualiza sozinho a cada 5 segundos. Toque num jogador para ver o perfil dele.
 
 <p align="center"><img src="img/ranking-pt.jpg" width="410" alt="Ranking das facções"> <img src="img/online-pt.jpg" width="410" alt="Jogadores online"></p>
@@ -178,7 +179,7 @@ Cada título tem **um dono só**, até o próximo evento coroar outro. Ele apare
 
 Duas abas novas na Guerra, desde a 4.2. Só entram personagens **puros**, que nunca usaram MODS.
 
-- **Corrida:** quem chega mais rápido a cada nível (10, 20, 30…), contando o tempo de jogo do personagem, e os puros de nível mais alto. Seus personagens entram sozinhos quando você joga com a conta conectada.
+- **Corrida:** quem chega mais rápido a cada nível (10, 20, 30…), contando o tempo de jogo do personagem, e os puros de nível mais alto. Seus personagens entram sozinhos quando você joga com a conta conectada. Desde a 4.6, personagens de jogos salvos que nunca foram abertos no Multiplayer, ou que aparecem já em nível alto, ficam fora.
 - **Speedrun:** em **Novo Jogo**, logo depois da abertura, o jogo oferece o **Modo Speedrun**: correr contra o tempo até qualquer um dos 3 finais, em Normal, Difícil ou Ironman. O tempo é o total jogado (mortes e recargas contam) e aparece na janela **MODS**.
 - Na run vale só o jogo original: sem MODS, Teleporte, cofre de qualquer lugar, Técnicas e entregas da Guerra, itens com gemas, loot extra do mod e salas multiplayer. Baixar a dificuldade ou abrir o personagem numa sala encerra a run, com aviso na tela.
 - O mais rápido leva o título **Relâmpago**.
@@ -629,7 +630,7 @@ Tudo que o mod adicionou aparece em **português, inglês, espanhol ou russo**, 
 
 **Perco meu progresso ao voltar para o jogo solo?** Não. O multiplayer usa o mesmo personagem e o mesmo save do jogo solo. Só lembre de salvar antes de sair.
 
-**Atualizar apaga meus saves?** Não. Quem tem qualquer versão da 3.0 à 4.4 instala a 4.5 por cima. Quem vem da 1.0 ou 2.0 instala como um app novo, ao lado do antigo.
+**Atualizar apaga meus saves?** Não. Quem tem qualquer versão da 3.0 à 4.5 instala a 4.6 por cima. Quem vem da 1.0 ou 2.0 instala como um app novo, ao lado do antigo.
 
 **Meu celular é de 32 bits. Funciona?** A partir da 4.0, o jogo também instala em celulares 32 bits (armeabi-v7a).
 

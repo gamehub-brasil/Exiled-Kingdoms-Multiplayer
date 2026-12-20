@@ -158,7 +158,7 @@ The **Events** tab shows the schedule in your phone's time. Each event stays ope
 
 ## 🏅 Titles
 
-Each title has **a single owner** until the next event crowns someone else. It shows in every chat, on the profile and above the name in the game.
+Each title has **a single owner** until the next event crowns someone else. It shows in every chat, on the profile and above the name in the game. Since 4.6, it shows animated in chat, like on the War screen.
 
 <div align="center"><img src="img/titulos-en.jpg" width="820" alt="War titles"></div>
 
@@ -168,10 +168,11 @@ Each title has **a single owner** until the next event crowns someone else. It s
 | **Warlord** | Whoever knocked out the most rivals in the Cup for the champion faction |
 | **Boss Slayer** | The top scorer against the last Boss of the day |
 | **Lightning** | Whoever finished the game fastest in Speedrun, until someone beats the time |
+| **Cup Champion** | Since 4.6: everyone in the faction that won the Cup, until the next champion. Joining the faction after the win does not count |
 
 ## 📊 Ranking and Online
 
-- **Ranking:** each faction's points for the week (each one adds up its 20 best players), the Cup placement and the Tournament podium. Your hero now faces **forward**, with their own gear.
+- **Ranking:** each faction's points for the week (each one adds up its 20 best players), the Cup placement and the Tournament podium. Your hero now faces **forward**, with their own gear. Since 4.6, tap a faction to see its members, who counts, where the points come from and its Cup matches, or tap a player to see the week's points, where they came from and a **See profile** button.
 - **Online:** how many players are online right now, by faction, class, level and country. It refreshes by itself every 5 seconds. Tap a player to see their profile.
 
 <p align="center"><img src="img/ranking-en.jpg" width="410" alt="Faction ranking"> <img src="img/online-en.jpg" width="410" alt="Players online"></p>
@@ -180,7 +181,7 @@ Each title has **a single owner** until the next event crowns someone else. It s
 
 Two new War tabs, since 4.2. Only **pure** characters, that never used MODS, take part.
 
-- **Race:** who reaches each level fastest (10, 20, 30…), counting the character's play time, plus the highest-level pure characters. Your characters join by themselves when you play signed in.
+- **Race:** who reaches each level fastest (10, 20, 30…), counting the character's play time, plus the highest-level pure characters. Your characters join by themselves when you play signed in. Since 4.6, characters from saved games that were never opened in the Multiplayer, or that show up already at a high level, stay out.
 - **Speedrun:** in **New Game**, right after the opening, the game offers **Speedrun Mode**: race the clock to any of the 3 endings, on Normal, Hard or Ironman. Time is the total played (deaths and reloads count) and shows in the **MODS** window.
 - A run allows only the original game: no MODS, Teleport, vault from anywhere, War techniques and deliveries, gem items, the mod's extra loot or multiplayer rooms. Lowering the difficulty or opening the character in a room ends the run, with a notice on screen.
 - The fastest gets the **Lightning** title.
@@ -631,7 +632,7 @@ Everything the mod adds appears in **English, Portuguese, Spanish or Russian**, 
 
 **Do I lose progress when I go back to single player?** No. Multiplayer uses the same character and the same save as the solo game. Just remember to save before leaving.
 
-**Does updating delete my saves?** No. If you have any version from 3.0 to 4.4, 4.5 installs over it. If you come from 1.0 or 2.0, it installs as a new app next to the old one.
+**Does updating delete my saves?** No. If you have any version from 3.0 to 4.5, 4.6 installs over it. If you come from 1.0 or 2.0, it installs as a new app next to the old one.
 
 **My phone is 32-bit. Does it work?** From 4.0 on, the game also installs on 32-bit phones (armeabi-v7a).
 

@@ -158,7 +158,7 @@ La pestaña **Eventos** muestra la agenda en la hora de tu teléfono. Cada event
 
 ## 🏅 Títulos
 
-Cada título tiene **un solo dueño**, hasta que el próximo evento corone a otro. Aparece en todos los chats, en el perfil y sobre el nombre en el juego.
+Cada título tiene **un solo dueño**, hasta que el próximo evento corone a otro. Aparece en todos los chats, en el perfil y sobre el nombre en el juego. Desde la 4.6, en el chat aparece animado, como en la pantalla de la Guerra.
 
 <div align="center"><img src="img/titulos-es.jpg" width="820" alt="Títulos de la guerra"></div>
 
@@ -168,10 +168,11 @@ Cada título tiene **un solo dueño**, hasta que el próximo evento corone a otr
 | **Señor de la Guerra** | Quien más rivales derribó en la Copa por la facción campeona |
 | **Cazador de Jefes** | Quien más puntuó contra el último Jefe del día |
 | **Relámpago** | Quien terminó el juego más rápido en Speedrun, hasta que alguien supere el tiempo |
+| **Campeón de la Copa** | Desde la 4.6: todos los de la facción campeona de la Copa, hasta la próxima campeona. Quien entra en la facción después de la victoria no lo recibe |
 
 ## 📊 Ranking y En línea
 
-- **Ranking:** los puntos de la semana de cada facción (cada una suma sus 20 mejores jugadores), el puesto en la Copa y el podio del Torneo. Tu héroe ahora aparece **de frente**, con su equipo.
+- **Ranking:** los puntos de la semana de cada facción (cada una suma sus 20 mejores jugadores), el puesto en la Copa y el podio del Torneo. Tu héroe ahora aparece **de frente**, con su equipo. Desde la 4.6, toca una facción para ver sus miembros, quién cuenta, de dónde vienen los puntos y sus partidos de la Copa, o toca a un jugador para ver los puntos de la semana, de dónde vinieron y el botón **Ver perfil**.
 - **En línea:** cuántos jugadores hay conectados ahora, por facción, clase, nivel y país. Se actualiza solo cada 5 segundos. Toca a un jugador para ver su perfil.
 
 <p align="center"><img src="img/ranking-es.jpg" width="410" alt="Ranking de facciones"> <img src="img/online-es.jpg" width="410" alt="Jugadores en línea"></p>
@@ -180,7 +181,7 @@ Cada título tiene **un solo dueño**, hasta que el próximo evento corone a otr
 
 Dos pestañas nuevas en la Guerra, desde la 4.2. Solo entran personajes **puros**, que nunca usaron MODS.
 
-- **Carrera:** quién llega más rápido a cada nivel (10, 20, 30…), contando el tiempo de juego del personaje, y los puros de nivel más alto. Tus personajes entran solos cuando juegas con la cuenta conectada.
+- **Carrera:** quién llega más rápido a cada nivel (10, 20, 30…), contando el tiempo de juego del personaje, y los puros de nivel más alto. Tus personajes entran solos cuando juegas con la cuenta conectada. Desde la 4.6, los personajes de partidas guardadas que nunca se abrieron en el Multijugador, o que aparecen ya en nivel alto, quedan fuera.
 - **Speedrun:** en **Nuevo Juego**, justo después de la introducción, el juego ofrece el **Modo Speedrun**: correr contra el reloj hasta cualquiera de los 3 finales, en Normal, Difícil o Ironman. El tiempo es el total jugado (las muertes y recargas cuentan) y aparece en la ventana **MODS**.
 - En la run solo vale el juego original: sin MODS, Teletransporte, cofre desde cualquier lugar, Técnicas y entregas de la Guerra, objetos con gemas, botín extra del mod ni salas multijugador. Bajar la dificultad o abrir el personaje en una sala termina la run, con un aviso en pantalla.
 - El más rápido gana el título **Relámpago**.
@@ -631,7 +632,7 @@ Todo lo que añade el mod aparece en **español, portugués, inglés o ruso**, s
 
 **¿Pierdo mi progreso al volver al juego en solitario?** No. El multijugador usa el mismo personaje y la misma partida que el juego en solitario. Solo recuerda guardar antes de salir.
 
-**¿Actualizar borra mis partidas?** No. Si tienes cualquier versión de la 3.0 a la 4.4, la 4.5 se instala encima. Si vienes de la 1.0 o la 2.0, se instala como una aplicación nueva, junto a la anterior.
+**¿Actualizar borra mis partidas?** No. Si tienes cualquier versión de la 3.0 a la 4.5, la 4.6 se instala encima. Si vienes de la 1.0 o la 2.0, se instala como una aplicación nueva, junto a la anterior.
 
 **Mi teléfono es de 32 bits. ¿Funciona?** Desde la 4.0, el juego también se instala en teléfonos de 32 bits (armeabi-v7a).
 
