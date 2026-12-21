@@ -577,7 +577,7 @@ En el menú de pausa, usa **Subir dificultad** o **Bajar dificultad**. En una sa
 
 ## 🎨 Apariencia del juego
 
-Desde la 4.7, en **Opciones → Apariencia** eliges entre **Clásico** (el aspecto original), **Cristal** (botones translúcidos y efectos de luz), **Libro** (cuero, oro y pergamino), **Hielo** (escarcha y fragmentos), **Forja** (hierro y brasas) y **Arcano** (estrellas y runas). El cambio es inmediato y también afecta a la ficha del personaje, las conversaciones, las barras de vida y las pantallas del Multijugador.
+Desde la 4.7, en **Opciones → Apariencia** eliges entre **Clásico** (el aspecto original), **Cristal** (botones translúcidos y efectos de luz), **Libro** (cuero, oro y pergamino), **Hielo** (escarcha y fragmentos), **Forja** (hierro y brasas), **Arcano** (estrellas y runas) y, desde la 4.8.3, **Grimorio** (carta lacrada y libro antiguo, con el diario en el reverso de la carta). El cambio es inmediato y también afecta a la ficha del personaje, las conversaciones, las barras de vida y las pantallas del Multijugador.
 
 ▶️ [Ver los seis aspectos de la 4.7 en YouTube](https://youtu.be/znrrlEQ7PP8)
 
@@ -669,7 +669,7 @@ Todo lo que añade el mod aparece en **español, portugués, inglés o ruso**, s
 
 **¿Pierdo mi progreso al volver al juego en solitario?** No. El multijugador usa el mismo personaje y la misma partida que el juego en solitario. Solo recuerda guardar antes de salir.
 
-**¿Actualizar borra mis partidas?** No. Si tienes cualquier versión de la 3.0 a la 4.8.1, la 4.8.2 se instala encima. Si vienes de la 1.0 o la 2.0, se instala como una aplicación nueva, junto a la anterior.
+**¿Actualizar borra mis partidas?** No. Si tienes cualquier versión de la 3.0 a la 4.8.2, la 4.8.3 se instala encima. Si vienes de la 1.0 o la 2.0, se instala como una aplicación nueva, junto a la anterior.
 
 **Mi teléfono es de 32 bits. ¿Funciona?** Desde la 4.0, el juego también se instala en teléfonos de 32 bits (armeabi-v7a).
 
