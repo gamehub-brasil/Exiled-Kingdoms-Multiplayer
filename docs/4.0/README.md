@@ -19,6 +19,8 @@
 
 **🆕 New in 4.2:** [MODS mark](#-mods-mark) · [Race and Speedrun](#-race-to-max-level-and-speedrun) · [Discord](https://discord.gg/qwRy8R7dy) in the game menu
 
+**🆕 New in 4.8:** [The Exiles' Lobby](#-the-exiles-lobby) · [External controller](#-external-controller)
+
 | 🌐 Multiplayer | 🧩 MODS and upgrades |
 |---|---|
 | [First access](#-first-access) | [MODS menu](#-mods-menu) |
@@ -483,6 +485,21 @@ In a group, each companion adds another 15% health. When someone leaves, enemies
 
 To keep it fair, the MODS are **locked** in the queue and in the arena.
 
+## 🏰 The Exiles' Lobby
+
+New in 4.8. A big square with no enemies, where players from **every room** meet and walk around together.
+
+1. On the **MULTIPLAYER** screen, tap **The Exiles' Lobby**. Inside the game, tap **MP** and then the same button.
+2. If you are on the menu, tap **Continue Game** and load your character. In a few seconds you reach the square.
+3. Only your character goes in. Your companion waits outside and comes back with you.
+4. The **speech bubble** button at the bottom opens gestures (wave, dance, clap and more), ready-made phrases and **Write...**. Players nearby see the bubble above your character.
+5. To talk to an NPC, walk up close and tap their portrait in the top corner. **Hostess Lyra** explains the Lobby; the **Seal Quartermaster** takes you straight to the War shop.
+6. The **exit** button, next to the bubble, takes you back to the exact spot where you were.
+
+On special dates the Lobby changes its look by itself. At Christmas it has snow, coloured lights in the square and Christmas music.
+
+<div align="center"><img src="../4.8/img/lobby-en.jpg" width="760" alt="Two players in The Exiles' Lobby"></div>
+
 ---
 
 # 🧩 MODS and upgrades
@@ -564,6 +581,20 @@ Since 4.7, **Options → Appearance** lets you choose **Classic** (the original 
 
 ▶️ [Watch the six looks of 4.7 on YouTube](https://youtu.be/znrrlEQ7PP8)
 
+## 🎮 External controller
+
+New in 4.8. Connect a controller to the phone over Bluetooth and use:
+
+| Button | What it does |
+|---|---|
+| **Select** | Opens the character sheet and inventory |
+| **Start** | Opens the menu |
+| **R3** | Opens the map |
+| **B** | Goes back |
+| **D-pad** | Walks |
+
+With a controller connected, the map screen opens without the joystick and buttons on top of it.
+
 ## 📰 News and videos inside the game
 
 The **News and videos** button on the menu shows what changed in each version, our channels' videos and those of our **partner channels**. When a new video is out, the button shows a number and the video gets a **NEW** tag.
@@ -638,7 +669,7 @@ Everything the mod adds appears in **English, Portuguese, Spanish or Russian**, 
 
 **Do I lose progress when I go back to single player?** No. Multiplayer uses the same character and the same save as the solo game. Just remember to save before leaving.
 
-**Does updating delete my saves?** No. If you have any version from 3.0 to 4.7.3, 4.7.4 installs over it. If you come from 1.0 or 2.0, it installs as a new app next to the old one.
+**Does updating delete my saves?** No. If you have any version from 3.0 to 4.7.4, 4.8 installs over it. If you come from 1.0 or 2.0, it installs as a new app next to the old one.
 
 **My phone is 32-bit. Does it work?** From 4.0 on, the game also installs on 32-bit phones (armeabi-v7a).
 

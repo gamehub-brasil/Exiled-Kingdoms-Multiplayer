@@ -17,6 +17,8 @@
 
 **🆕 Novo na 4.2:** [Marca de MODS](#-marca-de-mods) · [Corrida e Speedrun](#-corrida-ao-nível-máximo-e-speedrun) · [Discord](https://discord.gg/qwRy8R7dy) no menu do jogo
 
+**🆕 Novo na 4.8:** [Lobby dos Exilados](#-lobby-dos-exilados) · [Controle externo](#-controle-externo)
+
 | 🌐 Multiplayer | 🧩 MODS e melhorias |
 |---|---|
 | [Primeiro acesso](#-primeiro-acesso) | [Menu MODS](#-menu-mods) |
@@ -481,6 +483,21 @@ Em grupo, cada companheiro soma mais 15% de vida. Quando alguém sai, os inimigo
 
 Para a luta ser justa, os MODS ficam **bloqueados** na fila e na arena.
 
+## 🏰 Lobby dos Exilados
+
+Novo na 4.8. Uma praça grande, sem inimigos, onde os jogadores de **todas as salas** se encontram e passeiam juntos.
+
+1. Na tela **MULTIPLAYER**, toque em **Lobby dos Exilados**. Dentro do jogo, toque em **MP** e depois no mesmo botão.
+2. Se estiver no menu, toque em **Continuar Jogo** e carregue o seu personagem. Em poucos segundos você chega à praça.
+3. Só o seu personagem entra. O companheiro espera fora e volta com você.
+4. O botão de **balão**, no rodapé, abre os gestos (acenar, dançar, aplaudir e outros), frases prontas e **Escrever...**. Quem está perto vê o balão em cima do seu personagem.
+5. Para falar com um NPC, chegue perto e toque no retrato dele no canto de cima. A **Anfitriã Lyra** explica o Lobby; o **Intendente dos Selos** leva direto à loja da Guerra.
+6. O botão de **sair**, ao lado do balão, leva você de volta ao lugar exato onde estava.
+
+Em datas especiais o Lobby muda de visual sozinho. No Natal tem neve, luzes coloridas na praça e músicas de Natal.
+
+<div align="center"><img src="../4.8/img/lobby-pt.jpg" width="760" alt="Dois jogadores no Lobby dos Exilados"></div>
+
 ---
 
 # 🧩 MODS e melhorias
@@ -562,6 +579,20 @@ Desde a 4.7, em **Opções → Aparência** você escolhe entre **Clássico** (o
 
 ▶️ [Ver os seis visuais da 4.7 no YouTube](https://youtu.be/znrrlEQ7PP8)
 
+## 🎮 Controle externo
+
+Novo na 4.8. Conecte um controle ao celular por Bluetooth e use:
+
+| Botão | O que faz |
+|---|---|
+| **Select** | Abre a ficha e o inventário |
+| **Start** | Abre o menu |
+| **R3** | Abre o mapa |
+| **B** | Volta |
+| **D-pad** | Anda |
+
+Com um controle conectado, a tela do mapa abre sem o joystick e os botões por cima.
+
 ## 📰 Novidades e vídeos dentro do jogo
 
 O botão **Novidades e vídeos** do menu mostra o que mudou em cada versão, os vídeos dos nossos canais e os dos **canais parceiros**. Quando sai um vídeo novo, o botão mostra um número e o vídeo ganha a marca **NOVO**.
@@ -636,7 +667,7 @@ Tudo que o mod adicionou aparece em **português, inglês, espanhol ou russo**, 
 
 **Perco meu progresso ao voltar para o jogo solo?** Não. O multiplayer usa o mesmo personagem e o mesmo save do jogo solo. Só lembre de salvar antes de sair.
 
-**Atualizar apaga meus saves?** Não. Quem tem qualquer versão da 3.0 à 4.7.3 instala a 4.7.4 por cima. Quem vem da 1.0 ou 2.0 instala como um app novo, ao lado do antigo.
+**Atualizar apaga meus saves?** Não. Quem tem qualquer versão da 3.0 à 4.7.4 instala a 4.8 por cima. Quem vem da 1.0 ou 2.0 instala como um app novo, ao lado do antigo.
 
 **Meu celular é de 32 bits. Funciona?** A partir da 4.0, o jogo também instala em celulares 32 bits (armeabi-v7a).
 

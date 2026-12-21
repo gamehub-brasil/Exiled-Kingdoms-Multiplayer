@@ -88,6 +88,13 @@ Fale com o **Mestre da Arena**, no **Vale Lannegar**. Todos lutam com as armas d
 
 <div align="center"><img src="docs/3.1/arena.gif" width="640" alt="Luta na arena"></div>
 
+### 🏰 Lobby dos Exilados, novo na 4.8
+Uma praça grande, sem inimigos, onde jogadores de todas as salas se encontram. Toque em **Lobby dos Exilados** na tela MULTIPLAYER, converse por balões, faça gestos e fale com NPCs só do Lobby. No Natal, tem neve, luzes e músicas de Natal.
+
+<div align="center"><img src="docs/4.8/img/lobby-pt.jpg" width="760" alt="Dois jogadores no Lobby dos Exilados"></div>
+
+👉 [Como funciona o Lobby](docs/4.0/README.pt-BR.md#-lobby-dos-exilados)
+
 ## 🧩 MODS e melhorias
 
 Tudo começa **desligado**. Ligue só o que quiser, em cada personagem.
@@ -101,6 +108,7 @@ Tudo começa **desligado**. Ligue só o que quiser, em cada personagem.
 | 🔐 **4 cofres** | Guarde e retire itens de qualquer lugar |
 | 🌀 **Teleporte** | Viaje para 16 cidades |
 | 🎚️ **Dificuldade** | Aumente ou diminua a qualquer momento |
+| 🎮 **Controle externo** | Novo na 4.8: Select, Start, R3, B e D-pad. [Veja os botões](docs/4.0/README.pt-BR.md#-controle-externo) |
 | 📰 **Novidades e vídeos** | Atualizações e vídeos dentro do jogo, com atualização em um toque |
 | 💾 **Jogos salvos protegidos** | A partir da 3.4, uma cópia é guardada antes de cada atualização feita pelo jogo |
 
@@ -120,7 +128,7 @@ Tudo começa **desligado**. Ligue só o que quiser, em cada personagem.
 
 **Posso ter o jogo original instalado junto?** Pode. O mod é um aplicativo separado.
 
-**Atualizar apaga meus saves?** Não. A 4.7.4 instala por cima de qualquer versão da 3.0 à 4.7.3 e mantém tudo. Só não desinstale o jogo: isso apaga os jogos salvos.
+**Atualizar apaga meus saves?** Não. A 4.8 instala por cima de qualquer versão da 3.0 à 4.7.4 e mantém tudo. Só não desinstale o jogo: isso apaga os jogos salvos.
 
 **Funciona em celular de 32 bits?** Sim, a partir da 4.0.
 

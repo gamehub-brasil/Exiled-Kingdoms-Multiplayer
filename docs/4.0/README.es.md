@@ -19,6 +19,8 @@
 
 **🆕 Nuevo en la 4.2:** [Marca de MODS](#-marca-de-mods) · [Carrera y Speedrun](#-carrera-al-nivel-máximo-y-speedrun) · [Discord](https://discord.gg/qwRy8R7dy) en el menú del juego
 
+**🆕 Nuevo en la 4.8:** [Lobby de los Exiliados](#-lobby-de-los-exiliados) · [Mando externo](#-mando-externo)
+
 | 🌐 Multijugador | 🧩 MODS y mejoras |
 |---|---|
 | [Primer acceso](#-primer-acceso) | [Menú MODS](#-menú-mods) |
@@ -483,6 +485,21 @@ En grupo, cada compañero suma otro 15% de vida. Cuando alguien sale, los enemig
 
 Para que la lucha sea justa, los MODS quedan **bloqueados** en la cola y en la arena.
 
+## 🏰 Lobby de los Exiliados
+
+Nuevo en la 4.8. Una plaza grande, sin enemigos, donde jugadores de **todas las salas** se encuentran y pasean juntos.
+
+1. En la pantalla **MULTIPLAYER**, toca **Lobby de los Exiliados**. Dentro del juego, toca **MP** y después el mismo botón.
+2. Si estás en el menú, toca **Continuar Juego** y carga tu personaje. En pocos segundos llegas a la plaza.
+3. Solo entra tu personaje. Tu compañero espera fuera y vuelve contigo.
+4. El botón del **globo**, abajo, abre los gestos (saludar, bailar, aplaudir y más), frases listas y **Escribir...**. Quien está cerca ve el globo encima de tu personaje.
+5. Para hablar con un NPC, acércate y toca su retrato en la esquina de arriba. La **Anfitriona Lyra** explica el Lobby; el **Intendente de Sellos** te lleva directo a la tienda de la Guerra.
+6. El botón de **salir**, junto al globo, te lleva de vuelta al lugar exacto donde estabas.
+
+En fechas especiales el Lobby cambia de aspecto solo. En Navidad tiene nieve, luces de colores en la plaza y música navideña.
+
+<div align="center"><img src="../4.8/img/lobby-en.jpg" width="760" alt="Dos jugadores en el Lobby de los Exiliados"></div>
+
 ---
 
 # 🧩 MODS y mejoras
@@ -564,6 +581,20 @@ Desde la 4.7, en **Opciones → Apariencia** eliges entre **Clásico** (el aspec
 
 ▶️ [Ver los seis aspectos de la 4.7 en YouTube](https://youtu.be/znrrlEQ7PP8)
 
+## 🎮 Mando externo
+
+Nuevo en la 4.8. Conecta un mando al móvil por Bluetooth y usa:
+
+| Botón | Qué hace |
+|---|---|
+| **Select** | Abre la ficha y el inventario |
+| **Start** | Abre el menú |
+| **R3** | Abre el mapa |
+| **B** | Vuelve atrás |
+| **Cruceta** | Camina |
+
+Con un mando conectado, la pantalla del mapa se abre sin el joystick ni los botones encima.
+
 ## 📰 Novedades y vídeos dentro del juego
 
 El botón **Novedades y vídeos** del menú muestra qué cambió en cada versión, los vídeos de nuestros canales y los de los **canales asociados**. Cuando sale un vídeo nuevo, el botón muestra un número y el vídeo lleva la marca **NUEVO**.
@@ -638,7 +669,7 @@ Todo lo que añade el mod aparece en **español, portugués, inglés o ruso**, s
 
 **¿Pierdo mi progreso al volver al juego en solitario?** No. El multijugador usa el mismo personaje y la misma partida que el juego en solitario. Solo recuerda guardar antes de salir.
 
-**¿Actualizar borra mis partidas?** No. Si tienes cualquier versión de la 3.0 a la 4.7.3, la 4.7.4 se instala encima. Si vienes de la 1.0 o la 2.0, se instala como una aplicación nueva, junto a la anterior.
+**¿Actualizar borra mis partidas?** No. Si tienes cualquier versión de la 3.0 a la 4.7.4, la 4.8 se instala encima. Si vienes de la 1.0 o la 2.0, se instala como una aplicación nueva, junto a la anterior.
 
 **Mi teléfono es de 32 bits. ¿Funciona?** Desde la 4.0, el juego también se instala en teléfonos de 32 bits (armeabi-v7a).
 

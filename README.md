@@ -90,6 +90,13 @@ Talk to the **Arena Master** in **Lannegar Valley**. Everyone fights with the ar
 
 <div align="center"><img src="docs/3.1/arena.gif" width="640" alt="Arena fight"></div>
 
+### 🏰 The Exiles' Lobby, new in 4.8
+A big square with no enemies, where players from every room meet. Tap **The Exiles' Lobby** on the MULTIPLAYER screen, chat with speech bubbles, make gestures and talk to Lobby-only NPCs. At Christmas it has snow, lights and Christmas music.
+
+<div align="center"><img src="docs/4.8/img/lobby-en.jpg" width="760" alt="Two players in The Exiles' Lobby"></div>
+
+👉 [How the Lobby works](docs/4.0/README.md#-the-exiles-lobby)
+
 ## 🧩 MODS and upgrades
 
 Everything starts **off**. Turn on only what you want, for each character.
@@ -103,6 +110,7 @@ Everything starts **off**. Turn on only what you want, for each character.
 | 🔐 **4 vaults** | Store and take items from anywhere |
 | 🌀 **Teleport** | Travel to 16 towns |
 | 🎚️ **Difficulty** | Raise or lower it at any time |
+| 🎮 **External controller** | New in 4.8: Select, Start, R3, B and D-pad. [See the buttons](docs/4.0/README.md#-external-controller) |
 | 📰 **News and videos** | Updates and videos inside the game, with one-tap updating |
 | 💾 **Protected saves** | From 3.4 on, a copy is kept before every update the game makes |
 
@@ -122,7 +130,7 @@ Everything starts **off**. Turn on only what you want, for each character.
 
 **Can I keep the original game installed?** Yes. The mod is a separate app.
 
-**Does updating erase my saves?** No. 4.7.4 installs over any version from 3.0 to 4.7.3 and keeps everything. Just do not uninstall the game: that deletes your saved games.
+**Does updating erase my saves?** No. 4.8 installs over any version from 3.0 to 4.7.4 and keeps everything. Just do not uninstall the game: that deletes your saved games.
 
 **Does it work on 32-bit phones?** Yes, from 4.0 on.
 
