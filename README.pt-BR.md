@@ -128,7 +128,7 @@ Tudo começa **desligado**. Ligue só o que quiser, em cada personagem.
 
 **Posso ter o jogo original instalado junto?** Pode. O mod é um aplicativo separado.
 
-**Atualizar apaga meus saves?** Não. A 4.8 instala por cima de qualquer versão da 3.0 à 4.7.4 e mantém tudo. Só não desinstale o jogo: isso apaga os jogos salvos.
+**Atualizar apaga meus saves?** Não. A 4.8.1 instala por cima de qualquer versão da 3.0 à 4.8 e mantém tudo. Só não desinstale o jogo: isso apaga os jogos salvos.
 
 **Funciona em celular de 32 bits?** Sim, a partir da 4.0.
 
