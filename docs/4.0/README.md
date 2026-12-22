@@ -577,7 +577,7 @@ On the pause menu, use **Raise Difficulty** or **Lower Difficulty**. In a room o
 
 ## 🎨 How the game looks
 
-Since 4.7, **Options → Appearance** lets you choose **Classic** (the original look), **Glass** (translucent buttons and light effects), **Book** (leather, gold and parchment), **Ice** (frost and shards), **Forge** (iron and embers), **Arcane** (stars and runes) or, since 4.8.3, **Grimoire** (a sealed letter and an old book, with your journal on the back of the letter). The change is instant and also covers the character sheet, the dialogues, the health bars and the Multiplayer screens.
+Since 4.7, **Options → Appearance** lets you choose **Classic** (the original look), **Glass** (translucent buttons and light effects), **Book** (leather, gold and parchment), **Ice** (frost and shards), **Forge** (iron and embers), **Arcane** (stars and runes) or, since 4.9, **Grimoire** (a sealed letter and an old book, with your journal on the back of the letter). The change is instant and also covers the character sheet, the dialogues, the health bars and the Multiplayer screens.
 
 ▶️ [Watch the six looks of 4.7 on YouTube](https://youtu.be/znrrlEQ7PP8)
 
@@ -669,7 +669,7 @@ Everything the mod adds appears in **English, Portuguese, Spanish or Russian**, 
 
 **Do I lose progress when I go back to single player?** No. Multiplayer uses the same character and the same save as the solo game. Just remember to save before leaving.
 
-**Does updating delete my saves?** No. If you have any version from 3.0 to 4.8.2, 4.8.3 installs over it. If you come from 1.0 or 2.0, it installs as a new app next to the old one.
+**Does updating delete my saves?** No. If you have any version from 3.0 to 4.8.3, 4.9 installs over it. If you come from 1.0 or 2.0, it installs as a new app next to the old one.
 
 **My phone is 32-bit. Does it work?** From 4.0 on, the game also installs on 32-bit phones (armeabi-v7a).
 

@@ -575,7 +575,7 @@ No menu de pausa, use **Aumentar dificuldade** ou **Diminuir dificuldade**. Numa
 
 ## 🎨 Aparência do jogo
 
-Desde a 4.7, em **Opções → Aparência** você escolhe entre **Clássico** (o visual original), **Vidro** (botões translúcidos e efeitos de luz), **Livro** (couro, ouro e pergaminho), **Gelo** (geada e estilhaços), **Forja** (ferro e brasas), **Arcano** (estrelas e runas) e, desde a 4.8.3, **Grimório** (carta lacrada e livro antigo, com o diário no verso da carta). A troca vale na hora e também muda a ficha do personagem, as conversas, as barras de vida e as telas do Multiplayer.
+Desde a 4.7, em **Opções → Aparência** você escolhe entre **Clássico** (o visual original), **Vidro** (botões translúcidos e efeitos de luz), **Livro** (couro, ouro e pergaminho), **Gelo** (geada e estilhaços), **Forja** (ferro e brasas), **Arcano** (estrelas e runas) e, desde a 4.9, **Grimório** (carta lacrada e livro antigo, com o diário no verso da carta). A troca vale na hora e também muda a ficha do personagem, as conversas, as barras de vida e as telas do Multiplayer.
 
 ▶️ [Ver os seis visuais da 4.7 no YouTube](https://youtu.be/znrrlEQ7PP8)
 
@@ -667,7 +667,7 @@ Tudo que o mod adicionou aparece em **português, inglês, espanhol ou russo**, 
 
 **Perco meu progresso ao voltar para o jogo solo?** Não. O multiplayer usa o mesmo personagem e o mesmo save do jogo solo. Só lembre de salvar antes de sair.
 
-**Atualizar apaga meus saves?** Não. Quem tem qualquer versão da 3.0 à 4.8.2 instala a 4.8.3 por cima. Quem vem da 1.0 ou 2.0 instala como um app novo, ao lado do antigo.
+**Atualizar apaga meus saves?** Não. Quem tem qualquer versão da 3.0 à 4.8.3 instala a 4.9 por cima. Quem vem da 1.0 ou 2.0 instala como um app novo, ao lado do antigo.
 
 **Meu celular é de 32 bits. Funciona?** A partir da 4.0, o jogo também instala em celulares 32 bits (armeabi-v7a).
 
