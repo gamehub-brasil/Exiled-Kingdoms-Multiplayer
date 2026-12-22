@@ -577,7 +577,7 @@ On the pause menu, use **Raise Difficulty** or **Lower Difficulty**. In a room o
 
 ## 🎨 How the game looks
 
-Since 4.7, **Options → Appearance** lets you choose **Classic** (the original look), **Glass** (translucent buttons and light effects), **Book** (leather, gold and parchment), **Ice** (frost and shards), **Forge** (iron and embers), **Arcane** (stars and runes) or, since 4.9, **Grimoire** (a sealed letter and an old book, with your journal on the back of the letter). The change is instant and also covers the character sheet, the dialogues, the health bars and the Multiplayer screens.
+Since 4.7, **Options → Appearance** lets you choose **Classic** (the original look), **Glass** (translucent buttons and light effects), **Book** (leather, gold and parchment), **Ice** (frost and shards), **Forge** (iron and embers), **Arcane** (stars and runes) or, since 4.8.3, **Grimoire** (a sealed letter and an old book, with your journal on the back of the letter). The change is instant and also covers the character sheet, the dialogues, the health bars and the Multiplayer screens.
 
 ▶️ [Watch the six looks of 4.7 on YouTube](https://youtu.be/znrrlEQ7PP8)
 

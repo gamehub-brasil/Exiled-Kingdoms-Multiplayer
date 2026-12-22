@@ -577,7 +577,7 @@ En el menú de pausa, usa **Subir dificultad** o **Bajar dificultad**. En una sa
 
 ## 🎨 Apariencia del juego
 
-Desde la 4.7, en **Opciones → Apariencia** eliges entre **Clásico** (el aspecto original), **Cristal** (botones translúcidos y efectos de luz), **Libro** (cuero, oro y pergamino), **Hielo** (escarcha y fragmentos), **Forja** (hierro y brasas), **Arcano** (estrellas y runas) y, desde la 4.9, **Grimorio** (carta lacrada y libro antiguo, con el diario en el reverso de la carta). El cambio es inmediato y también afecta a la ficha del personaje, las conversaciones, las barras de vida y las pantallas del Multijugador.
+Desde la 4.7, en **Opciones → Apariencia** eliges entre **Clásico** (el aspecto original), **Cristal** (botones translúcidos y efectos de luz), **Libro** (cuero, oro y pergamino), **Hielo** (escarcha y fragmentos), **Forja** (hierro y brasas), **Arcano** (estrellas y runas) y, desde la 4.8.3, **Grimorio** (carta lacrada y libro antiguo, con el diario en el reverso de la carta). El cambio es inmediato y también afecta a la ficha del personaje, las conversaciones, las barras de vida y las pantallas del Multijugador.
 
 ▶️ [Ver los seis aspectos de la 4.7 en YouTube](https://youtu.be/znrrlEQ7PP8)
 

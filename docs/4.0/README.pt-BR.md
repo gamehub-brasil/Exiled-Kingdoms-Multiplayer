@@ -575,7 +575,7 @@ No menu de pausa, use **Aumentar dificuldade** ou **Diminuir dificuldade**. Numa
 
 ## 🎨 Aparência do jogo
 
-Desde a 4.7, em **Opções → Aparência** você escolhe entre **Clássico** (o visual original), **Vidro** (botões translúcidos e efeitos de luz), **Livro** (couro, ouro e pergaminho), **Gelo** (geada e estilhaços), **Forja** (ferro e brasas), **Arcano** (estrelas e runas) e, desde a 4.9, **Grimório** (carta lacrada e livro antigo, com o diário no verso da carta). A troca vale na hora e também muda a ficha do personagem, as conversas, as barras de vida e as telas do Multiplayer.
+Desde a 4.7, em **Opções → Aparência** você escolhe entre **Clássico** (o visual original), **Vidro** (botões translúcidos e efeitos de luz), **Livro** (couro, ouro e pergaminho), **Gelo** (geada e estilhaços), **Forja** (ferro e brasas), **Arcano** (estrelas e runas) e, desde a 4.8.3, **Grimório** (carta lacrada e livro antigo, com o diário no verso da carta). A troca vale na hora e também muda a ficha do personagem, as conversas, as barras de vida e as telas do Multiplayer.
 
 ▶️ [Ver os seis visuais da 4.7 no YouTube](https://youtu.be/znrrlEQ7PP8)
 
